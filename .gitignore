@@ -119,8 +119,11 @@ Research Projects/**
 
 # Video files and raw extraction frames
 *.webm
+*WhatsApp Video*.mp4
 case-studies/ambica-dovetail/video_frames/
 case-studies/ranbval-social/ranbval-demo.mp4
+case-studies/ranbval-social/ranbval-zero-trace-demo.mp4
+case-studies/ranbval-social/*.mp4
 case-studies/ranbval-social/video_frames/
 case-studies/universal-ai-reel-generator/Ahsan_Editorial_Reel_Pro.mp4
 case-studies/universal-ai-reel-generator/final_flawless_voice.wav

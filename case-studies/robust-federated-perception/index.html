@@ -13,6 +13,7 @@
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/research-3d4d5d-lab.css">
 
     <style>
         :root {
@@ -1050,6 +1051,7 @@
             color: #38bdf8;
         }
     </style>
+    <link rel="stylesheet" href="../../assets/css/concept-3d-banner.css">
 </head>
 <body>
 
@@ -1148,6 +1150,13 @@
             </div>
         </div>
     </header>
+
+    <!-- Interactive 3D Concept Architecture Banner (Pure Project Idea, Zero Stats) -->
+    <section class="c3d-hero-section" id="concept-3d-banner">
+        <div class="c3d-container">
+            <div data-concept-banner="robust-federated-perception"></div>
+        </div>
+    </section>
 
     <!-- Statement Banner -->
     <section class="statement-banner">
@@ -1267,7 +1276,9 @@
                     <div class="tech-box">
                         <h5><i class="fas fa-terminal"></i> Technical Deep Dive</h5>
                         <ul>
-                            <li><strong>Quantitative Causal Chain:</strong> Spearman correlation between client dataset size and update $L_2$ norm is $ho = +0.68$ ($p = 0.001$). Correlation between size and Krum selection count is $ho = -0.53$ ($p = 0.017$).</li>
+                            <li><strong>Quantitative Causal Chain:</strong> Spearman correlation between client dataset size and update $L_2$ norm is $
+ho = +0.68$ ($p = 0.001$). Correlation between size and Krum selection count is $
+ho = -0.53$ ($p = 0.017$).</li>
                             <li><strong>Wholesale Tail Data Loss:</strong> Krum selects <code>adverse_dawndusk_0</code> (108 frames) in 26/30 rounds and <code>overcast_dawndusk_0</code> in 4/30 rounds. The remaining 18 clients &mdash; accounting for 95% of the data &mdash; are never selected once.</li>
                             <li><strong>The Shrink Attack:</strong> An adversary aware of this bias simply scales its malicious update by 0.05, guaranteeing Krum selects it every round and plunging Multi-Krum to <strong>0.497</strong> (below random guessing).</li>
                         </ul>
@@ -1362,7 +1373,8 @@
                         <h5><i class="fas fa-terminal"></i> Technical Deep Dive</h5>
                         <ul>
                             <li><strong>Step 1 (Server Direction):</strong> Server trains 3 local epochs on $D_{	ext{srv}}$ (300 clean samples) to generate clean unit reference $d_0 = g_0 / \|g_0\|$.</li>
-                            <li><strong>Step 2 (Size-Invariant Alignment):</strong> Normalises each client update to unit length $d_i = u_i / \|u_i\|$, computing cosine alignment $a_i = \langle d_i, d_0 angle$. Eliminates update magnitude from scoring entirely!</li>
+                            <li><strong>Step 2 (Size-Invariant Alignment):</strong> Normalises each client update to unit length $d_i = u_i / \|u_i\|$, computing cosine alignment $a_i = \langle d_i, d_0 
+angle$. Eliminates update magnitude from scoring entirely!</li>
                             <li><strong>Step 3 (Relative MAD Standing):</strong> Scores client standing dynamically using Median Absolute Deviation: $s_i = 	ext{sigmoid}((a_i - 	ext{median}(a))/(1.5 \cdot 	ext{MAD}(a)))$, with a strict hard cutoff $s_i = 0$ if $a_i \le 0$.</li>
                             <li><strong>Step 4 (Reputation Memory):</strong> Exponential moving average $r_i \leftarrow 0.7 r_i + 0.3 s_i$ after a 5-round warm-up.</li>
                             <li><strong>Step 5 (Multiplicative Gating):</strong> Weight $w_i = 	ext{normalise}(s_{i,	ext{size}} 	imes t_i)$ &mdash; multiplying size weights by trust gates rather than substituting them.</li>
@@ -1559,6 +1571,59 @@
         </article>
     </main>
 
+    <!-- Interactive 3D / 4D / 5D Byzantine & Safety Manifold Lab -->
+    <section class="wrapper lab-3d-section" id="lab-3d4d5d">
+        <div class="lab-header-wrap">
+            <span class="lab-eyebrow"><i class="fas fa-cubes"></i> Interactive 3D / 4D / 5D Adversarial Defense Lab</span>
+            <h2 class="lab-title">Interactive 5D Byzantine Surface &amp; Pedestrian Safety Corridor</h2>
+            <p class="lab-subtitle">
+                Rotate the 3D surface across <strong>7 Aggregators &times; 7 Threat Regimes</strong>, drag the <strong>4D Byzantine Fleet Compromise Slider (0% &rarr; 45%)</strong> to stress-test robustness live, and inspect the 5D pedestrian miss-rate stability corridor.
+            </p>
+        </div>
+
+        <div class="dual-explanation" style="margin-bottom: 1.5rem;">
+            <div class="plain-box">
+                <h5><i class="fas fa-lightbulb"></i> Plain English Breakdown</h5>
+                <p>Slide the yellow <strong>4D Compromised Fleet</strong> handle from 0% to 45% of vehicles turned malicious: notice how legacy defences (Krum and Multi-Krum) collapse sharply downward while <strong>TAG stays completely flat and safe (0.710 &rarr; 0.706)</strong> with a tight 0.012 pedestrian miss-rate swing.</p>
+            </div>
+            <div class="tech-box">
+                <h5><i class="fas fa-microchip"></i> 5D Dimension Mapping</h5>
+                <ul>
+                    <li><strong>Defense Manifold:</strong> <code>X=Attack Vector</code>, <code>Y=Aggregator</code>, <code>Z=Balanced Acc</code>, <code>4D=Byzantine % (0..45%)</code>, <code>5D=Margin vs Chance</code>.</li>
+                    <li><strong>Safety Corridor:</strong> <code>X=Clean Miss</code>, <code>Y=Attack Miss</code>, <code>Z=Stability Band</code>, <code>4D=Threat Lens</code>, <code>5D=Certification Tier</code>.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="lab-grid-two">
+            <div data-lab-spec="federated-defense"></div>
+            <div data-lab-spec="federated-safety"></div>
+        </div>
+
+        <div class="lab-plates-grid">
+            <div class="lab-plate-card" onclick="openLightbox('images/fig10-3d4d5d-byzantine-surface.jpg', '4D Adversarial Fleet Surface: Trust-Gated Aggregation (TAG) Plateau vs Krum &amp; Multi-Krum Collapse (45% Byzantine)')">
+                <img src="images/fig10-3d4d5d-byzantine-surface.jpg" alt="Robust Federated 3D Byzantine Surface">
+                <div class="lab-plate-cap">
+                    <div>
+                        <strong>Plate 10 · 4D Byzantine Defense Surface (7&times;7 Threats)</strong>
+                        <span>TAG Hold 0.706–0.711 · Krum Collapse 0.460 · 45% Adversary Tolerance</span>
+                    </div>
+                    <i class="fas fa-expand-alt" style="color:var(--cyan);"></i>
+                </div>
+            </div>
+            <div class="lab-plate-card" onclick="openLightbox('images/fig11-3d4d5d-pedestrian-safety-5d.jpg', '5D Safety-Critical Pedestrian Miss-Rate Corridor Across 20 Autonomous Vehicle Clients &amp; 8 Weather Domains')">
+                <img src="images/fig11-3d4d5d-pedestrian-safety-5d.jpg" alt="Federated 5D Pedestrian Safety Corridor">
+                <div class="lab-plate-cap">
+                    <div>
+                        <strong>Plate 11 · 5D Pedestrian Miss-Rate Safety Corridor</strong>
+                        <span>TAG 0.012 Band vs Krum 0.348 (3.4&times; Dangerous Swing)</span>
+                    </div>
+                    <i class="fas fa-expand-alt" style="color:var(--cyan);"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Three Negative Results Section -->
     <section class="wrapper">
         <div class="section-header">
@@ -1702,5 +1767,8 @@
             }
         }
     </script>
+    <script src="../../assets/js/research-3d4d5d-lab.js"></script>
+    <script src="../../assets/js/concept-3d-meshes.js"></script>
+    <script src="../../assets/js/concept-3d-banner.js"></script>
 </body>
 </html>

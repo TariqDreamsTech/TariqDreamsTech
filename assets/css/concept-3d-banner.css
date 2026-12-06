@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Pure Visual 3D Banner Stage (Zero Text Clutter, Live Spin & Movement)
+   ========================================================================== */
+
+.c3d-hero-section {
+    padding: 0.75rem 0 2.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.c3d-container {
+    width: 100%;
+    max-width: var(--container-max, 1260px);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.c3d-card {
+    background: radial-gradient(circle at 50% 42%, #0d162c 0%, #05070e 82%);
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 28px 80px -20px rgba(0, 0, 0, 0.92), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    position: relative;
+}
+
+.c3d-stage {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    background: radial-gradient(ellipse at 50% 44%, #101d3b 0%, #050811 82%);
+    cursor: grab;
+    user-select: none;
+    touch-action: pan-y;
+    overflow: hidden;
+}
+
+.c3d-stage:active {
+    cursor: grabbing;
+}
+
+.c3d-stage canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .c3d-stage {
+        height: 360px;
+    }
+}
+
+@media (max-width: 640px) {
+    .c3d-container {
+        padding: 0 1rem;
+    }
+    .c3d-stage {
+        height: 290px;
+    }
+}

@@ -85,21 +85,24 @@
             padding: 1rem 0;
         }
         .nav-inner {
-            max-width: var(--container-max);
+            max-width: 1380px;
             margin: 0 auto;
-            padding: 0 1.5rem;
+            padding: 0 1.25rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 0.75rem;
         }
         .nav-back {
             display: inline-flex;
             align-items: center;
-            gap: 0.6rem;
+            gap: 0.5rem;
             color: var(--text-secondary);
             text-decoration: none;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             font-weight: 500;
+            white-space: nowrap;
+            flex-shrink: 0;
             transition: color 0.2s ease, transform 0.2s ease;
         }
         .nav-back:hover {
@@ -114,7 +117,9 @@
             color: #ffffff;
             display: flex;
             align-items: center;
-            gap: 0.5rem;
+            gap: 0.4rem;
+            white-space: nowrap;
+            flex-shrink: 0;
         }
         .nav-brand span {
             color: var(--gold);
@@ -251,11 +256,14 @@
             perspective: 1000px;
         }
         .phone-mockup {
-            width: 275px;
-            height: 560px;
-            background: #090c12;
-            border-radius: 40px;
-            border: 4px solid #1f2733;
+            width: 264px;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            background: #0b0f17;
+            border-radius: 30px;
+            border: 3px solid #202938;
+            padding: 8px 8px 0 8px;
             box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.06);
             position: relative;
             overflow: hidden;
@@ -269,47 +277,43 @@
             box-shadow: 0 35px 80px -15px rgba(234, 179, 8, 0.25), 0 0 0 1px rgba(234, 179, 8, 0.3);
         }
         .phone-mockup.featured {
-            width: 295px;
-            height: 600px;
+            width: 288px;
+            height: auto;
             border-color: rgba(234, 179, 8, 0.45);
             box-shadow: 0 30px 75px -15px rgba(234, 179, 8, 0.25), 0 0 0 1px rgba(234, 179, 8, 0.3);
             z-index: 2;
         }
         .phone-notch {
-            position: absolute;
-            top: 10px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-            height: 18px;
-            background: #000000;
-            border-radius: 12px;
-            z-index: 10;
+            display: none;
         }
         .phone-screen {
             width: 100%;
-            height: 100%;
+            aspect-ratio: 9 / 19.2;
             overflow: hidden;
-            background: #000;
+            background: #04060b;
+            border-radius: 22px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
         .phone-screen img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
+            object-fit: contain;
+            object-position: center;
             display: block;
         }
         .phone-caption {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: linear-gradient(0deg, rgba(5, 7, 11, 0.95) 0%, rgba(5, 7, 11, 0.6) 70%, transparent 100%);
-            padding: 1.25rem 1rem 0.85rem;
+            position: relative;
+            background: transparent;
+            padding: 0.7rem 0.55rem 0.82rem;
             text-align: center;
-            font-size: 0.78rem;
+            font-size: 0.74rem;
             font-family: var(--font-mono);
             color: #cbd5e1;
             font-weight: 500;
+            line-height: 1.35;
         }
         .phone-caption span {
             color: var(--gold);
@@ -394,8 +398,8 @@
         /* Showcase Split Section */
         .showcase-block {
             display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-            gap: 4rem;
+            grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+            gap: 3rem;
             align-items: center;
             margin: 4.5rem 0;
             width: 100%;
@@ -404,7 +408,7 @@
             box-sizing: border-box;
         }
         .showcase-block.reverse {
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
         }
         .showcase-block.reverse .showcase-text-col {
             order: 2;
@@ -422,12 +426,32 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 1.5rem;
-            flex-wrap: wrap;
+            gap: 1.25rem;
+            flex-wrap: nowrap;
             min-width: 0;
             width: 100%;
             max-width: 100%;
             box-sizing: border-box;
+        }
+        .showcase-media-col .phone-mockup {
+            width: 255px;
+            height: auto;
+            border-radius: 30px;
+        }
+        .showcase-media-col .phone-mockup.single-featured {
+            width: 295px;
+            height: auto;
+            border-radius: 32px;
+            border-color: rgba(16, 185, 129, 0.48);
+            box-shadow: 0 28px 70px -15px rgba(16, 185, 129, 0.25), 0 0 0 1px rgba(16, 185, 129, 0.28);
+        }
+        .showcase-media-col .phone-mockup.zt-frame {
+            border-color: rgba(16, 185, 129, 0.42);
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.85), 0 0 24px rgba(16, 185, 129, 0.14);
+        }
+        .showcase-media-col .phone-mockup.zt-frame:hover {
+            border-color: #10b981;
+            box-shadow: 0 32px 75px -15px rgba(16, 185, 129, 0.3);
         }
         .showcase-eyebrow {
             font-family: var(--font-mono);
@@ -440,6 +464,9 @@
             gap: 0.5rem;
             margin-bottom: 0.75rem;
             font-weight: 700;
+        }
+        .showcase-eyebrow.emerald {
+            color: #34d399;
         }
         .showcase-h2 {
             font-family: var(--font-display);
@@ -460,21 +487,34 @@
             list-style: none;
             display: flex;
             flex-direction: column;
-            gap: 0.85rem;
+            gap: 0.9rem;
             margin: 1.5rem 0;
         }
         .showcase-feature-list li {
-            display: flex;
-            align-items: flex-start;
-            gap: 0.75rem;
+            position: relative;
+            display: block;
+            padding-left: 1.55rem;
             font-size: 0.95rem;
             color: #cbd5e1;
-            line-height: 1.5;
+            line-height: 1.62;
+        }
+        .showcase-feature-list li strong {
+            color: #ffffff;
         }
         .showcase-feature-list li i {
+            position: absolute;
+            left: 0;
+            top: 0.28rem;
             color: var(--gold);
-            margin-top: 0.25rem;
-            font-size: 0.85rem;
+            font-size: 0.88rem;
+        }
+        .showcase-feature-list.emerald li i {
+            color: #34d399;
+        }
+        @media (max-width: 1120px) {
+            .showcase-media-col {
+                flex-wrap: wrap;
+            }
         }
         .showcase-tags {
             display: flex;
@@ -663,7 +703,7 @@
             line-height: 1.4;
         }
 
-        /* Project Ownership & Founder Journey */
+        /* Project Ownership & Architect Journey */
         .ownership-box {
             background: linear-gradient(135deg, rgba(234, 179, 8, 0.08) 0%, rgba(56, 189, 248, 0.04) 100%);
             border: 1px solid var(--border-highlight);
@@ -865,13 +905,19 @@
         }
 
         @media (max-width: 640px) {
+            .wrapper { padding: 0 1rem; }
+            .nav-inner { padding: 0 0.9rem; gap: 0.5rem; flex-wrap: wrap; }
+            .nav-brand, .nav-status { display: none !important; }
+            .vt-btn { font-size: 0.72rem; padding: 0.32rem 0.65rem; }
             .meta-grid { grid-template-columns: 1fr; }
             .exec-metrics-grid { grid-template-columns: 1fr; }
             .problem-grid, .solution-grid, .tech-grid { grid-template-columns: 1fr; }
             .ownership-stats { grid-template-columns: 1fr; }
             .cta-btn-row { flex-direction: column; }
-            .phone-mockup { width: 240px; height: 500px; }
-            .phone-mockup.featured { width: 260px; height: 530px; }
+            .phone-mockup, .showcase-media-col .phone-mockup { width: min(260px, 78vw); height: auto; }
+            .phone-mockup.featured, .showcase-media-col .phone-mockup.single-featured { width: min(275px, 82vw); height: auto; }
+            .interactive-comparison-wrapper { padding: 1.5rem 1rem; }
+            .ownership-box { padding: 1.75rem 1.25rem; }
             .notion-grid { grid-template-columns: 1fr; }
         }
     
@@ -997,7 +1043,356 @@
             color: #0b0d13;
         }
 
+        /* ═══════════════════════════════════════════════════════════════════════
+           NEXT-LEVEL UPGRADES: NAV TOGGLE, V2 ZERO-TRACE VIDEO THEATER & 23-SCREEN VAULT
+           ═══════════════════════════════════════════════════════════════════════ */
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            flex-wrap: nowrap;
+            flex-shrink: 0;
+        }
+        .nav-quick-links {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            white-space: nowrap;
+        }
+        .nav-pill-link {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            padding: 0.32rem 0.65rem;
+            border-radius: 9999px;
+            border: 1px solid transparent;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+        .nav-pill-link:hover {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--border-subtle);
+        }
+        .nav-pill-link.emerald {
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.08);
+            border-color: rgba(16, 185, 129, 0.28);
+        }
+        .nav-pill-link.emerald:hover {
+            background: rgba(16, 185, 129, 0.18);
+            color: #fff;
+        }
+        .view-toggle-pill {
+            display: inline-flex;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-subtle);
+            border-radius: 9999px;
+            padding: 3px;
+        }
+        .vt-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            font-family: var(--font-main);
+            font-size: 0.76rem;
+            font-weight: 600;
+            padding: 0.35rem 0.8rem;
+            border-radius: 9999px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+        .vt-btn.active {
+            background: var(--gold);
+            color: #06070a;
+            box-shadow: 0 2px 10px rgba(234, 179, 8, 0.35);
+        }
+
+        /* Hero quick CTA strip */
+        .hero-action-strip {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+        .hero-btn-emerald {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: #03150e;
+            font-weight: 800;
+            font-size: 0.92rem;
+            padding: 0.8rem 1.45rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .hero-btn-emerald:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(16, 185, 129, 0.5);
+        }
+        .hero-btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            background: rgba(255, 255, 255, 0.04);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            font-weight: 600;
+            font-size: 0.92rem;
+            padding: 0.8rem 1.45rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .hero-btn-outline:hover {
+            background: rgba(234, 179, 8, 0.12);
+            border-color: var(--gold);
+            color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        /* V2 Zero-Trace Interactive Video Theater */
+        .zero-trace-section {
+            padding: 5.5rem 0;
+            border-bottom: 1px solid var(--border-subtle);
+            background: radial-gradient(circle 900px at 20% 20%, rgba(16, 185, 129, 0.07), transparent 65%),
+                        radial-gradient(circle 700px at 85% 75%, rgba(234, 179, 8, 0.05), transparent 60%);
+            position: relative;
+        }
+        .eyebrow-badge.emerald {
+            background: rgba(16, 185, 129, 0.1);
+            border-color: rgba(16, 185, 129, 0.35);
+            color: #34d399;
+        }
+        .zt-theater-grid {
+            display: grid;
+            grid-template-columns: 350px minmax(0, 1fr);
+            gap: 3rem;
+            align-items: start;
+            margin-top: 2.5rem;
+        }
+        .zt-video-column {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            position: sticky;
+            top: 5.5rem;
+        }
+        .phone-mockup.video-device {
+            width: 300px;
+            height: auto;
+            border: 4px solid rgba(16, 185, 129, 0.45);
+            border-radius: 34px;
+            padding: 8px 8px 0 8px;
+            box-shadow: 0 30px 90px -15px rgba(0, 0, 0, 0.95),
+                        0 0 45px rgba(16, 185, 129, 0.22),
+                        0 0 0 1px rgba(16, 185, 129, 0.35);
+            cursor: zoom-in;
+            background: #0b0f17;
+        }
+        .phone-mockup.video-device .phone-screen {
+            aspect-ratio: 9 / 19.45;
+            border-radius: 26px;
+        }
+        .phone-mockup.video-device:hover {
+            transform: translateY(-4px);
+            border-color: #10b981;
+            box-shadow: 0 34px 95px -15px rgba(16, 185, 129, 0.32),
+                        0 0 0 1px rgba(16, 185, 129, 0.5);
+        }
+        #ztStageImg {
+            transition: opacity 0.18s ease;
+        }
+        .zt-live-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 0.35rem 0.9rem;
+            border-radius: 9999px;
+        }
+        .zt-timeline-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .zt-crypto-flow {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0.75rem;
+            background: var(--bg-card);
+            border: 1px solid rgba(16, 185, 129, 0.22);
+            border-radius: var(--radius-lg);
+            padding: 1.25rem;
+        }
+        .zt-crypto-node {
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 0.85rem 0.75rem;
+            text-align: center;
+            position: relative;
+        }
+        .zt-crypto-node i {
+            color: #34d399;
+            font-size: 1.15rem;
+            margin-bottom: 0.4rem;
+            display: block;
+        }
+        .zt-crypto-node strong {
+            display: block;
+            font-size: 0.76rem;
+            color: #fff;
+            margin-bottom: 0.2rem;
+        }
+        .zt-crypto-node span {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            color: var(--text-muted);
+        }
+        .zt-steps-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .zt-step-item {
+            display: grid;
+            grid-template-columns: 76px 1fr auto;
+            gap: 1rem;
+            align-items: center;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.25rem;
+            cursor: pointer;
+            transition: all 0.22s ease;
+            text-align: left;
+        }
+        .zt-step-item:hover {
+            background: var(--bg-card-hover);
+            border-color: rgba(16, 185, 129, 0.4);
+            transform: translateX(4px);
+        }
+        .zt-step-item.active {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), var(--bg-card));
+            border-color: #10b981;
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.18);
+        }
+        .zt-step-time {
+            font-family: var(--font-mono);
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            padding: 0.35rem 0.55rem;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .zt-step-title {
+            font-family: var(--font-display);
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 0.2rem;
+        }
+        .zt-step-desc {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+        .zt-step-btn {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 0.35rem 0.75rem;
+            border-radius: 9999px;
+            white-space: nowrap;
+        }
+
+        /* Enhanced Lightbox Prev/Next Arrows */
+        .lightbox-nav-btn {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: #fff;
+            font-size: 1.25rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            z-index: 1000000;
+        }
+        .lightbox-nav-btn:hover {
+            background: var(--gold);
+            color: #06070a;
+            border-color: var(--gold);
+            transform: translateY(-50%) scale(1.08);
+        }
+        .lightbox-prev { left: 1.5rem; }
+        .lightbox-next { right: 1.5rem; }
+        .lightbox-counter {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--gold);
+            margin-top: 0.5rem;
+        }
+
+        @media (max-width: 1024px) {
+            .zt-theater-grid {
+                grid-template-columns: 1fr;
+            }
+            .zt-video-column {
+                position: static;
+            }
+            .zt-crypto-flow {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 1240px) {
+            .nav-quick-links {
+                display: none;
+            }
+        }
+        @media (max-width: 640px) {
+            .zt-step-item {
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
+            }
+            .zt-crypto-flow {
+                grid-template-columns: 1fr;
+            }
+            .phone-mockup.video-device {
+                width: min(290px, 82vw);
+                height: auto;
+            }
+        }
+
     </style>
+    <link rel="stylesheet" href="../../assets/css/concept-3d-banner.css">
+    <link rel="stylesheet" href="../../assets/css/research-3d4d5d-lab.css">
 </head>
 <body>
 
@@ -1013,8 +1408,21 @@
             <div class="nav-brand">
                 <span>Tariq</span>DreamsTech
             </div>
-            <div class="nav-status">
-                <span class="nav-status-dot"></span> 16 PILLARS · REACT NATIVE &amp; DISTRIBUTED BACKEND
+            <div class="nav-right-group">
+                <div class="nav-quick-links">
+                    <a href="#zero-trace-v2" class="nav-pill-link emerald"><i class="fas fa-shield-halved"></i> V2 Flow</a>
+                    <a href="#zero-trace-frames" class="nav-pill-link emerald">7 V2 Screens</a>
+                    <a href="#relationship-intelligence" class="nav-pill-link">Pillars</a>
+                    <a href="#auth-and-security" class="nav-pill-link">Auth &amp; Streaks</a>
+                    <a href="#problem-solution" class="nav-pill-link">Comparison</a>
+                </div>
+                <div class="view-toggle-pill" id="viewToggle">
+                    <button class="vt-btn active" data-mode="tech" type="button"><i class="fas fa-code"></i> Technical</button>
+                    <button class="vt-btn" data-mode="nt" type="button"><i class="fas fa-user-friends"></i> Plain English</button>
+                </div>
+                <div class="nav-status" style="white-space:nowrap;">
+                    <span class="nav-status-dot"></span> 23 SCREENS · V2
+                </div>
             </div>
         </div>
     </nav>
@@ -1023,21 +1431,34 @@
     <section class="hero-section">
         <div class="wrapper">
             <div class="eyebrow-badge">
-                <i class="fas fa-mobile-screen-button"></i> 16-Pillar Ecosystem · Mobile Architecture &amp; Distributed Backend
+                <i class="fas fa-mobile-screen-button"></i> 16-Pillar Ecosystem · Zero-Trace V2 Release · Mobile &amp; Distributed Backend
             </div>
 
-            <h1 class="hero-h1">Ranbval: The AI Social, Work, Memory &amp; Gaming Super-System</h1>
+            <h1 class="hero-h1 tech-only">Ranbval: The AI Social, Work, Memory &amp; Gaming Super-System</h1>
+            <h1 class="hero-h1 nt-only" style="display:none;">Ranbval: One Private, Ad-Free Super App for Chats, Calls, Work &amp; AI</h1>
             <div class="hero-tagline">“You don’t win by chasing competition — you win by building a vision so powerful that competition becomes irrelevant.”</div>
 
-            <p class="hero-desc">
-                How a distributed systems backend architect engineered an all-in-one AI social super-system from scratch. Uniting <strong>16 integrated pillars</strong>: from sub-15ms real-time chat, 30-day connection streaks, and autonomous AI voice proxies to group game arcade coordination, milestone freelancing, zero-trust Constellation Privacy Vaults, and automated life memories. Bridging heavy-duty backend engineering (polyglot persistence with <strong>PostgreSQL, MongoDB &amp; Redis</strong>, <strong>RFC 6238 TOTP 2FA</strong>, mTLS) directly to a cross-platform <strong>React Native</strong> mobile client.
+            <p class="hero-desc tech-only">
+                How a distributed systems backend architect engineered an all-in-one AI social super-system from scratch. Uniting <strong>16 integrated pillars</strong>: from sub-15ms real-time chat, Zero-Trace ephemeral auto-wipe privacy, encrypted phonebook hash matching, and autonomous AI voice proxies to group game arcade coordination, milestone freelancing, zero-trust Constellation Privacy Vaults, and automated life memories. Bridging heavy-duty backend engineering (polyglot persistence with <strong>PostgreSQL, MongoDB &amp; Redis</strong>, <strong>RFC 6238 TOTP 2FA</strong>, mTLS) directly to a cross-platform <strong>React Native</strong> mobile client.
             </p>
+            <p class="hero-desc nt-only" style="display:none;">
+                Normal social and messaging apps spy on your conversations, sell your data to advertisers, and force you to switch between 10 different apps every day. I built <strong>Ranbval</strong> from the ground up as a complete, zero-trace private super-app where messages automatically self-destruct after viewing, an AI assistant can answer phone calls in your voice when you're busy, friends can play live AI-hosted games, and freelancers get paid safely inside chat.
+            </p>
+
+            <div class="hero-action-strip">
+                <a href="#zero-trace-v2" class="hero-btn-emerald">
+                    <i class="fas fa-shield-halved"></i> Explore V2 Zero-Trace Flow
+                </a>
+                <a href="#zero-trace-frames" class="hero-btn-outline">
+                    <i class="fas fa-layer-group"></i> Walk Through All Features (Left-Right)
+                </a>
+            </div>
 
             <!-- Meta Strip -->
             <div class="meta-grid">
                 <div class="meta-col">
-                    <span class="meta-title">Lead Systems Architect</span>
-                    <span class="meta-value accent">Ahsan Tariq (Lead Systems Architect)</span>
+                    <span class="meta-title">System Owner &amp; Architect</span>
+                    <span class="meta-value accent">Ahsan Tariq (AI/ML &amp; Forward Deployed Engineer)</span>
                 </div>
                 <div class="meta-col">
                     <span class="meta-title">Mobile Architecture</span>
@@ -1049,7 +1470,7 @@
                 </div>
                 <div class="meta-col">
                     <span class="meta-title">Security Protocol</span>
-                    <span class="meta-value">RFC 6238 TOTP 2FA · KMS Dynamic Encryption · Vault</span>
+                    <span class="meta-value">Zero-Trace Auto-Wipe · RFC 6238 TOTP 2FA · KMS Vault</span>
                 </div>
             </div>
 
@@ -1091,6 +1512,13 @@
         </div>
     </section>
 
+    <!-- Interactive 3D Concept Architecture Banner (Pure Project Idea, Zero Stats) -->
+    <section class="c3d-hero-section" id="concept-3d-banner">
+        <div class="c3d-container">
+            <div data-concept-banner="ranbval-social"></div>
+        </div>
+    </section>
+
     <!-- Statement Banner (TheHexaTown Signature) -->
     <section class="statement-banner">
         <div class="wrapper">
@@ -1123,6 +1551,341 @@
                     <div class="exec-num gold">&lt;15ms</div>
                     <div class="exec-label">Bi-Directional Event Dispatch</div>
                     <div class="exec-sub">Asynchronous WebSockets · Real-time presence · Message reactions &amp; smart reply chips</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         V2.0 ZERO-TRACE PRIVACY & LIVE PROOF RELEASE (VIDEO + 7 CUT FRAMES)
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <section class="zero-trace-section" id="zero-trace-v2">
+        <div class="wrapper">
+            <div class="split-header-row" style="text-align:center;">
+                <div class="eyebrow-badge emerald"><i class="fas fa-shield-halved"></i> NEW V2.0 RELEASE · ZERO-TRACE PRIVACY &amp; LIVE PROOF</div>
+                <h2 class="split-h2 tech-only">Zero-Trace Mobile Experience: Interactive 7-Stage Cryptographic Flow</h2>
+                <h2 class="split-h2 nt-only" style="display:none;">New Private Messaging Build: Explore Every V2 Security Screen</h2>
+                <p class="split-sub tech-only" style="margin:0 auto;">
+                    Captured frame-by-frame from the production React Native iOS build. Showcases OAuth enclave binding, watermarked anti-screenshot chat surfaces, <strong>Live Proof</strong> cryptographic session indicators, <strong>auto-wipe-upon-view</strong> ephemeral E2EE threads, SHA-256 encrypted phonebook discovery, and real-time notifications.
+                </p>
+                <p class="split-sub nt-only" style="margin:0 auto; display:none;">
+                    Real production screenshots from the latest iPhone build of Ranbval. Select any stage below to inspect Google enclave login, self-erasing chats, encrypted phonebook matching, and live privacy alerts.
+                </p>
+            </div>
+
+            <!-- Interactive 2-Column Stage Previewer + 7-Step Cryptographic Flow -->
+            <div class="zt-theater-grid">
+                
+                <!-- Left Column: Interactive V2 Phone Previewer -->
+                <div class="zt-video-column">
+                    <div class="zt-live-pill">
+                        <span class="nav-status-dot" style="background:#34d399; box-shadow:0 0 8px #34d399;"></span>
+                        INTERACTIVE 7-STAGE FLOW · V2 FRAMES
+                    </div>
+                    <div class="phone-mockup video-device" id="ztStagePhone" onclick="openActiveStageLightbox()">
+                        <div class="phone-screen">
+                            <img id="ztStageImg" src="images/17-ranbval-zero-trace-launch.jpg" alt="Ranbval V2 Zero-Trace Stage Preview" />
+                        </div>
+                        <div class="phone-caption">
+                            <span id="ztStageBadge" style="color:#34d399;">01 · 00:00s</span> · <span id="ztStageLabel" style="color:#cbd5e1;font-weight:500;">Zero-Trace Launch Shield</span>
+                        </div>
+                    </div>
+                    <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--text-muted); text-align:center;">
+                        Click any stage on the right to preview screen · Click phone to zoom
+                    </div>
+                </div>
+
+                <!-- Right Column: Cryptographic Lifecycle + 7 Synchronized Steps -->
+                <div class="zt-timeline-column">
+                    
+                    <!-- 5-Stage Cryptographic Architecture Pipeline Strip -->
+                    <div class="zt-crypto-flow">
+                        <div class="zt-crypto-node">
+                            <i class="fab fa-google"></i>
+                            <strong>OAuth Enclave</strong>
+                            <span>Zero-Trace Boot</span>
+                        </div>
+                        <div class="zt-crypto-node">
+                            <i class="fas fa-key"></i>
+                            <strong>Session Handshake</strong>
+                            <span>Token Hydration</span>
+                        </div>
+                        <div class="zt-crypto-node">
+                            <i class="fas fa-fingerprint"></i>
+                            <strong>Watermark Matrix</strong>
+                            <span>Live Proof Shield</span>
+                        </div>
+                        <div class="zt-crypto-node">
+                            <i class="fas fa-fire-flame-curved"></i>
+                            <strong>Auto-Wipe E2EE</strong>
+                            <span>Burn Upon View</span>
+                        </div>
+                        <div class="zt-crypto-node">
+                            <i class="fas fa-address-book"></i>
+                            <strong>Hashed Contacts</strong>
+                            <span>Blind SHA Matching</span>
+                        </div>
+                    </div>
+
+                    <!-- Interactive 7-Stage Frame Switcher -->
+                    <div class="zt-steps-list" id="ztStepsList">
+                        <div class="zt-step-item active" data-stage="0" onclick="selectZeroTraceStage(0, this)">
+                            <span class="zt-step-time">00:00s</span>
+                            <div>
+                                <div class="zt-step-title">01 · Zero-Trace Privacy Launch &amp; OAuth Lock</div>
+                                <div class="zt-step-desc tech-only">Neon-emerald security shield ("Zero-Trace Privacy. Live Proof.") over tiled anti-leak <code>ranbval</code> watermark grid with 1-tap Google enclave sign-in.</div>
+                                <div class="zt-step-desc nt-only" style="display:none;">Clean dark-mode lock screen welcoming you to Ranbval's zero-tracking private network with 1-tap Google login.</div>
+                            </div>
+                            <span class="zt-step-btn"><i class="fas fa-eye"></i> Preview</span>
+                        </div>
+
+                        <div class="zt-step-item" data-stage="1" onclick="selectZeroTraceStage(1, this)">
+                            <span class="zt-step-time">00:03s</span>
+                            <div>
+                                <div class="zt-step-title">02 · Cryptographic Network Handshake</div>
+                                <div class="zt-step-desc tech-only">"Signing you into Ranbval Network..." — asymmetric session key negotiation, device fingerprint validation, and mTLS gateway bind.</div>
+                                <div class="zt-step-desc nt-only" style="display:none;">Secure encrypted tunnel setup verifying your device identity before loading any messages.</div>
+                            </div>
+                            <span class="zt-step-btn"><i class="fas fa-eye"></i> Preview</span>
+                        </div>
+
+                        <div class="zt-step-item" data-stage="2" onclick="selectZeroTraceStage(2, this)">
+                            <span class="zt-step-time">00:06s</span>
+                            <div>
+                                <div class="zt-step-title">03 · Personalized Enclave Session Hydration</div>
+                                <div class="zt-step-desc tech-only">"Welcome back to Ranbval, @ahsantariq0724!" — hydrates decrypted handle state and pre-warms Redis message streams without exposing raw PII.</div>
+                                <div class="zt-step-desc nt-only" style="display:none;">Instantly recognizes your handle and unlocks your private inbox safely in milliseconds.</div>
+                            </div>
+                            <span class="zt-step-btn"><i class="fas fa-eye"></i> Preview</span>
+                        </div>
+
+                        <div class="zt-step-item" data-stage="3" onclick="selectZeroTraceStage(3, this)">
+                            <span class="zt-step-time">00:09s</span>
+                            <div>
+                                <div class="zt-step-title">04 · Encrypted Chats Inbox, Live Proof &amp; Emerald Dock</div>
+                                <div class="zt-step-desc tech-only">Displays verified <code>Live Proof</code> cryptographic presence tag, archived vault folder, unread badge counter, and glowing emerald floating Camera/Profile/All Chats dock.</div>
+                                <div class="zt-step-desc nt-only" style="display:none;">Main private inbox showing active friends with a verified "Live Proof" badge, archived folder, and glowing camera launcher at the bottom.</div>
+                            </div>
+                            <span class="zt-step-btn"><i class="fas fa-eye"></i> Preview</span>
+                        </div>
+
+                        <div class="zt-step-item" data-stage="4" onclick="selectZeroTraceStage(4, this)">
+                            <span class="zt-step-time">00:12s</span>
+                            <div>
+                                <div class="zt-step-title">05 · Ephemeral Auto-Wipe Upon View E2EE Chat</div>
+                                <div class="zt-step-desc tech-only">Enforces top-bar security banner: <em>"Messages in this chat auto-wipe upon view. End-to-end encrypted."</em> Paired with forensic background watermarks &amp; verified <code>R</code> read receipts.</div>
+                                <div class="zt-step-desc nt-only" style="display:none;">Private chat thread where sensitive messages automatically erase themselves right after being viewed, with verified read receipts.</div>
+                            </div>
+                            <span class="zt-step-btn"><i class="fas fa-eye"></i> Preview</span>
+                        </div>
+
+                        <div class="zt-step-item" data-stage="5" onclick="selectZeroTraceStage(5, this)">
+                            <span class="zt-step-time">00:15s</span>
+                            <div>
+                                <div class="zt-step-title">06 · Privacy-Preserving Hashed Phonebook Discovery</div>
+                                <div class="zt-step-desc tech-only">Zero-knowledge contact matching: <em>"Sync Phonebook — Auto-match phone contacts with encrypted hashes"</em> plus @handle &amp; ephemeral ID search (<code>@f26bcsen3e01003</code>).</div>
+                                <div class="zt-step-desc nt-only" style="display:none;">Find friends safely by phone or username — Ranbval scrambles phone numbers into encrypted hashes so your contact list stays private.</div>
+                            </div>
+                            <span class="zt-step-btn"><i class="fas fa-eye"></i> Preview</span>
+                        </div>
+
+                        <div class="zt-step-item" data-stage="6" onclick="selectZeroTraceStage(6, this)">
+                            <span class="zt-step-time">00:18s</span>
+                            <div>
+                                <div class="zt-step-title">07 · Live Zero-Trace Privacy Notifications Drawer</div>
+                                <div class="zt-step-desc tech-only">Spring-animated bottom sheet displaying active enclave telemetry ("Welcome to Ranbval! Zero-trace privacy active.") and instant encrypted invite link alerts.</div>
+                                <div class="zt-step-desc nt-only" style="display:none;">Clean popup tray showing live confirmation that zero-trace privacy protection is active along with quick invite alerts.</div>
+                            </div>
+                            <span class="zt-step-btn"><i class="fas fa-eye"></i> Preview</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternating V2 Zero-Trace Showcase Row 1: Launch Gate & Enclave Handshake (Text Left · 2 Phones Right) -->
+    <section class="section-separator" id="zero-trace-frames">
+        <div class="wrapper">
+            <div class="showcase-block">
+                <div class="showcase-text-col">
+                    <div class="showcase-eyebrow emerald"><i class="fas fa-lock"></i> V2 CUT SCENES 01 &amp; 02 (00:00s – 00:06s) · ZERO-TRACE ENTRY</div>
+                    <h2 class="showcase-h2 tech-only">Zero-Trace Privacy Gate &amp; Asymmetric Enclave Handshake</h2>
+                    <h2 class="showcase-h2 nt-only" style="display:none;">Instant Private Sign-In with Zero Tracking Matrix</h2>
+                    <p class="showcase-desc tech-only">
+                        Every session in Ranbval V2 initiates inside a hardened cryptographic launch surface embossed with a faint dynamic anti-leak <code>ranbval</code> matrix watermark. Tapping Google OAuth triggers an asymmetric enclave handshake before any user payload is hydrated.
+                    </p>
+                    <p class="showcase-desc nt-only" style="display:none;">
+                        When you open the new Ranbval app, you enter through a sleek private lock screen with no annoying ads or tracking pixels. One tap signs you in securely and builds a private encrypted tunnel before your messages ever load.
+                    </p>
+                    <ul class="showcase-feature-list emerald">
+                        <li><i class="fas fa-check-circle"></i> <strong>Zero-Trace Launch Shield (00:00s):</strong> Neon emerald security padlock emblem (<em>"Zero-Trace Privacy. Live Proof."</em>) paired with single-tap Google OAuth and encrypted enclave configuration.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Network Enclave Tunnel (00:03s):</strong> <em>"Signing you into Ranbval Network..."</em> negotiates ephemeral Diffie-Hellman session keys and verifies device binding over mTLS.</li>
+                    </ul>
+                    <div class="showcase-tags">
+                        <span class="showcase-tag">Scene 01 · 00:00s</span>
+                        <span class="showcase-tag">Scene 02 · 00:03s</span>
+                        <span class="showcase-tag">OAuth Enclave</span>
+                        <span class="showcase-tag">mTLS Handshake</span>
+                    </div>
+                </div>
+                <div class="showcase-media-col">
+                    <div class="phone-mockup zt-frame" onclick="openLightbox('images/17-ranbval-zero-trace-launch.jpg', 'V2 Cut Frame 01 (00:00s): Launch Shield — RANBVAL Zero-Trace Privacy. Live Proof with Google Enclave OAuth')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/17-ranbval-zero-trace-launch.jpg" alt="Ranbval Zero-Trace Launch Screen" />
+                        </div>
+                        <div class="phone-caption">
+                            <span style="color:#34d399;">01 · 00:00s</span> · Zero-Trace Lock
+                        </div>
+                    </div>
+                    <div class="phone-mockup zt-frame" onclick="openLightbox('images/18-ranbval-network-auth-handshake.jpg', 'V2 Cut Frame 02 (00:03s): Cryptographic Network Tunnel — Signing you into Ranbval Network')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/18-ranbval-network-auth-handshake.jpg" alt="Ranbval Network Handshake" />
+                        </div>
+                        <div class="phone-caption">
+                            <span style="color:#34d399;">02 · 00:03s</span> · Network Handshake
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternating V2 Zero-Trace Showcase Row 2: Session Hydration & Live Proof Chats Inbox (2 Phones Left · Text Right) -->
+    <section class="section-separator" id="zero-trace-inbox">
+        <div class="wrapper">
+            <div class="showcase-block reverse">
+                <div class="showcase-text-col">
+                    <div class="showcase-eyebrow emerald"><i class="fas fa-comments"></i> V2 CUT SCENES 03 &amp; 04 (00:06s – 00:12s) · LIVE PROOF INBOX</div>
+                    <h2 class="showcase-h2 tech-only">Enclave Session Hydration &amp; Verified Live Proof Chats Hub</h2>
+                    <h2 class="showcase-h2 nt-only" style="display:none;">Verified Encrypted Inbox &amp; Anti-Screenshot Canvas</h2>
+                    <p class="showcase-desc tech-only">
+                        Once enclave authentication succeeds, Ranbval hydrates the verified user handle (<code>@ahsantariq0724</code>) and renders the dark-mode Chats hub protected by forensic subtle session watermarks, live online cryptographic status indicators, and a floating camera-first navigation dock.
+                    </p>
+                    <p class="showcase-desc nt-only" style="display:none;">
+                        Ranbval confirms your handle and opens a super-clean private inbox. A subtle background watermark protects against leaks, every chat shows a green <strong>Live Proof</strong> security tag, and a glowing emerald camera dock sits right at your thumb.
+                    </p>
+                    <ul class="showcase-feature-list emerald">
+                        <li><i class="fas fa-check-circle"></i> <strong>Handle State Hydration (00:06s):</strong> <em>"Welcome back to Ranbval, @ahsantariq0724!"</em> pre-warms Redis message streams without persisting unencrypted metadata to device storage.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Live Proof Inbox &amp; Emerald Dock (00:09s):</strong> Features instant encrypted chat search, dedicated Archived vault drawer, unread notification counter, green <code>Live Proof</code> verification pill, and floating <em>Profile · Camera · All Chats</em> dock.</li>
+                    </ul>
+                    <div class="showcase-tags">
+                        <span class="showcase-tag">Scene 03 · 00:06s</span>
+                        <span class="showcase-tag">Scene 04 · 00:09s</span>
+                        <span class="showcase-tag">Live Proof Badge</span>
+                        <span class="showcase-tag">Emerald Camera Dock</span>
+                    </div>
+                </div>
+                <div class="showcase-media-col">
+                    <div class="phone-mockup zt-frame" onclick="openLightbox('images/19-ranbval-session-hydration-welcome.jpg', 'V2 Cut Frame 03 (00:06s): Personalized Enclave State Hydration — @ahsantariq0724')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/19-ranbval-session-hydration-welcome.jpg" alt="Ranbval Session Welcome" />
+                        </div>
+                        <div class="phone-caption">
+                            <span style="color:#34d399;">03 · 00:06s</span> · Enclave Ready
+                        </div>
+                    </div>
+                    <div class="phone-mockup zt-frame" onclick="openLightbox('images/20-ranbval-zero-trace-chats-inbox.jpg', 'V2 Cut Frame 04 (00:09s): Encrypted Chats Inbox with Live Proof Pill, Watermark Grid & Floating Emerald Dock')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/20-ranbval-zero-trace-chats-inbox.jpg" alt="Ranbval Zero-Trace Chats Inbox" />
+                        </div>
+                        <div class="phone-caption">
+                            <span style="color:#34d399;">04 · 00:09s</span> · Live Proof Inbox
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternating V2 Zero-Trace Showcase Row 3: Auto-Wipe E2EE Thread & Hashed Phonebook (Text Left · 2 Phones Right) -->
+    <section class="section-separator" id="zero-trace-chat-discovery">
+        <div class="wrapper">
+            <div class="showcase-block">
+                <div class="showcase-text-col">
+                    <div class="showcase-eyebrow emerald"><i class="fas fa-fire-flame-curved"></i> V2 CUT SCENES 05 &amp; 06 (00:12s – 00:18s) · EPHEMERAL E2EE &amp; BLIND SYNC</div>
+                    <h2 class="showcase-h2 tech-only">Auto-Wipe Upon View E2EE Thread &amp; Hashed Contact Discovery</h2>
+                    <h2 class="showcase-h2 nt-only" style="display:none;">Self-Destructing Messages &amp; Blind Contact Matching</h2>
+                    <p class="showcase-desc tech-only">
+                        Every message inside a Zero-Trace thread executes automatic client/server eviction upon consumption while letting you test optional cryptographic history persistence. Even contact discovery avoids raw phonebook uploads via one-way cryptographic hashing.
+                    </p>
+                    <p class="showcase-desc nt-only" style="display:none;">
+                        Chats carry a live security guarantee at the top: messages auto-erase after viewing so no sensitive history lingers behind. Finding friends is equally private—your address book numbers are converted into scrambled secret hashes before matching.
+                    </p>
+                    <ul class="showcase-feature-list emerald">
+                        <li><i class="fas fa-check-circle"></i> <strong>Ephemeral Auto-Wipe E2EE (00:12s):</strong> Sticky security header confirms <em>"Messages in this chat auto-wipe upon view. End-to-end encrypted."</em> paired with watermarked bubbles &amp; green <code>R</code> read confirmations.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Blind Hashed Phonebook Sync (00:15s):</strong> <em>"Sync Phonebook — Auto-match phone contacts with encrypted hashes"</em> alongside @handle and ephemeral node ID lookup (<code>@f26bcsen3e01003</code>).</li>
+                    </ul>
+                    <div class="showcase-tags">
+                        <span class="showcase-tag">Scene 05 · 00:12s</span>
+                        <span class="showcase-tag">Scene 06 · 00:15s</span>
+                        <span class="showcase-tag">Auto-Wipe E2EE</span>
+                        <span class="showcase-tag">Hashed Phonebook Sync</span>
+                    </div>
+                </div>
+                <div class="showcase-media-col">
+                    <div class="phone-mockup zt-frame" onclick="openLightbox('images/21-ranbval-ephemeral-wipe-chat.jpg', 'V2 Cut Frame 05 (00:12s): Zero-Trace E2EE Thread — Messages auto-wipe upon view with R read receipts & anti-leak matrix')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/21-ranbval-ephemeral-wipe-chat.jpg" alt="Ranbval Ephemeral Auto-Wipe Chat" />
+                        </div>
+                        <div class="phone-caption">
+                            <span style="color:#34d399;">05 · 00:12s</span> · Auto-Wipe Chat
+                        </div>
+                    </div>
+                    <div class="phone-mockup zt-frame" onclick="openLightbox('images/22-ranbval-hashed-phonebook-discovery.jpg', 'V2 Cut Frame 06 (00:15s): New Chat & Encrypted Phonebook Sync — Match phonebook contacts via encrypted hashes')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/22-ranbval-hashed-phonebook-discovery.jpg" alt="Ranbval Hashed Phonebook Sync" />
+                        </div>
+                        <div class="phone-caption">
+                            <span style="color:#34d399;">06 · 00:15s</span> · Hashed Contacts
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternating V2 Zero-Trace Showcase Row 4: Live Notifications Drawer (Single Phone Left · Text Right) -->
+    <section class="section-separator" id="zero-trace-notifications">
+        <div class="wrapper">
+            <div class="showcase-block reverse">
+                <div class="showcase-text-col">
+                    <div class="showcase-eyebrow emerald"><i class="fas fa-bell"></i> V2 CUT SCENE 07 (00:18s – 00:21s) · REAL-TIME PRIVACY TELEMETRY</div>
+                    <h2 class="showcase-h2 tech-only">Live Zero-Trace Privacy Drawer &amp; Invite Link Dispatch</h2>
+                    <h2 class="showcase-h2 nt-only" style="display:none;">Live Privacy Protection Confirmation &amp; Instant Invites</h2>
+                    <p class="showcase-desc tech-only">
+                        Transparency builds trust. A gesture-driven spring bottom sheet displays real-time enclave confirmation pulses whenever Zero-Trace cryptographic shields activate, while generating single-use zero-trace network invitation tokens.
+                    </p>
+                    <p class="showcase-desc nt-only" style="display:none;">
+                        A smooth swipe-up notification tray gives you instant visual proof that your Zero-Trace privacy guard is active, plus ready-to-share private invite links to bring close friends onto the secure network.
+                    </p>
+                    <ul class="showcase-feature-list emerald">
+                        <li><i class="fas fa-check-circle"></i> <strong>Active Enclave Proof Alert (00:18s):</strong> Instant badge telemetry (<em>"Welcome to Ranbval! Zero-trace privacy active."</em>) confirms active ephemeral transport encryption and session isolation.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>One-Tap Mark All Read &amp; Clear:</strong> Zero-clutter drawer management synced across Redis real-time notification channels with encrypted Invite Link readiness.</li>
+                    </ul>
+                    <div class="showcase-tags">
+                        <span class="showcase-tag">Scene 07 · 00:18s</span>
+                        <span class="showcase-tag">Spring Bottom Sheet</span>
+                        <span class="showcase-tag">Zero-Trace Telemetry</span>
+                        <span class="showcase-tag">Private Invite Tokens</span>
+                    </div>
+                </div>
+                <div class="showcase-media-col">
+                    <div class="phone-mockup single-featured zt-frame" onclick="openLightbox('images/23-ranbval-live-notifications-drawer.jpg', 'V2 Cut Frame 07 (00:18s): Live Privacy Notifications Drawer — Welcome to Ranbval! Zero-trace privacy active & Invite Link Ready')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/23-ranbval-live-notifications-drawer.jpg" alt="Ranbval Live Privacy Notifications Drawer" />
+                        </div>
+                        <div class="phone-caption">
+                            <span style="color:#34d399;">07 · 00:18s</span> · Live Privacy Alerts
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1361,6 +2124,153 @@
                         </div>
                         <div class="phone-caption">
                             <span>RECIPROCITY</span> · Network Streaks
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternating Core Showcase Row A: Zero-Trust Auth & RFC 6238 TOTP 2FA (2 Phones Left · Text Right) -->
+    <section class="section-separator" id="auth-and-security">
+        <div class="wrapper">
+            <div class="showcase-block reverse">
+                <div class="showcase-text-col">
+                    <div class="showcase-eyebrow"><i class="fas fa-key"></i> CORE AUTHENTICATION · ZERO-TRUST ENTRY &amp; RFC 6238 2FA</div>
+                    <h2 class="showcase-h2 tech-only">Dual-Mode Sign-In Gateway &amp; Hardware-Grade 6-Digit TOTP 2FA</h2>
+                    <h2 class="showcase-h2 nt-only" style="display:none;">Bank-Grade Account Sign-In &amp; Two-Factor Code Lock</h2>
+                    <p class="showcase-desc tech-only">
+                        Every credential payload entering Ranbval is hardened with <strong>Argon2id</strong> memory-hard key derivation paired with <strong>RFC 6238 Time-Based One-Time Passwords (TOTP)</strong> and automated replay protection via Redis nonces.
+                    </p>
+                    <p class="showcase-desc nt-only" style="display:none;">
+                        Before anyone can enter your Ranbval account, both your password and a rotating 6-digit authenticator code are checked using strict cryptographic rules so hackers cannot replay old passwords.
+                    </p>
+                    <ul class="showcase-feature-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Hybrid OAuth + Encrypted Credentials:</strong> Seamless passwordless Google federation alongside hardened email/password authentication endpoints.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>RFC 6238 6-Digit Authenticator Enclave:</strong> Enforces time-window TOTP rotation with strict rate-limiting and zero-tolerance replay invalidation.</li>
+                    </ul>
+                    <div class="showcase-tags">
+                        <span class="showcase-tag">Argon2id KDF</span>
+                        <span class="showcase-tag">RFC 6238 TOTP</span>
+                        <span class="showcase-tag">Google OAuth</span>
+                        <span class="showcase-tag">Redis Anti-Replay</span>
+                    </div>
+                </div>
+                <div class="showcase-media-col">
+                    <div class="phone-mockup" onclick="openLightbox('images/02-ranbval-auth-signin.jpg', 'Auth Gateway: Argon2id Credentials & Federated Google OAuth Sign-In')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/02-ranbval-auth-signin.jpg" alt="Ranbval Auth Sign In" />
+                        </div>
+                        <div class="phone-caption">
+                            <span>AUTH GATEWAY</span> · Dual-Mode Sign-In
+                        </div>
+                    </div>
+                    <div class="phone-mockup" onclick="openLightbox('images/03-ranbval-2fa-authenticator.jpg', 'RFC 6238 TOTP 2FA: 6-Digit Authenticator Enforcement Screen')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/03-ranbval-2fa-authenticator.jpg" alt="RFC 6238 TOTP 2FA Screen" />
+                        </div>
+                        <div class="phone-caption">
+                            <span>RFC 6238 2FA</span> · 6-Digit TOTP Lock
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternating Core Showcase Row B: Identity Snapshot Card & Multi-Device Session Registry (Text Left · 2 Phones Right) -->
+    <section class="section-separator" id="identity-sessions">
+        <div class="wrapper">
+            <div class="showcase-block">
+                <div class="showcase-text-col">
+                    <div class="showcase-eyebrow"><i class="fas fa-id-card"></i> SOVEREIGN IDENTITY · PUBLIC SNAPSHOT &amp; MULTI-DEVICE SESSIONS</div>
+                    <h2 class="showcase-h2 tech-only">Controlled Identity Snapshot &amp; Live Multi-Device Session Registry</h2>
+                    <h2 class="showcase-h2 nt-only" style="display:none;">Control What People See &amp; Audit Every Logged-In Device</h2>
+                    <p class="showcase-desc tech-only">
+                        Audit your public exposure at a glance with the interactive <strong>Profile Snapshot Card</strong> while keeping full forensic oversight over every active Browser, macOS, and Android device token registered to your vault.
+                    </p>
+                    <p class="showcase-desc nt-only" style="display:none;">
+                        See an instant live preview of what strangers vs. close friends see on your profile card, and inspect a live security log of every computer, browser, or phone signed into your account.
+                    </p>
+                    <ul class="showcase-feature-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Real-Time Public Card Snapshot:</strong> Verifies exact visible fields (handle, verified ID, bio, location) filtered by your Constellation Vault rules.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Multi-Device Token Telemetry:</strong> Displays exact timestamps for Browser, macOS desktop, and Android mobile sessions with instant revocation support.</li>
+                    </ul>
+                    <div class="showcase-tags">
+                        <span class="showcase-tag">Identity Snapshot</span>
+                        <span class="showcase-tag">Browser / macOS / Android</span>
+                        <span class="showcase-tag">Session Audit</span>
+                        <span class="showcase-tag">Scoped Claims</span>
+                    </div>
+                </div>
+                <div class="showcase-media-col">
+                    <div class="phone-mockup" onclick="openLightbox('images/05-ranbval-profile-identity-card.jpg', 'Public Snapshot & Identity Card: Controlled Attribute Disclosure Preview')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/05-ranbval-profile-identity-card.jpg" alt="Profile Identity Snapshot Card" />
+                        </div>
+                        <div class="phone-caption">
+                            <span>IDENTITY CARD</span> · Public Snapshot
+                        </div>
+                    </div>
+                    <div class="phone-mockup" onclick="openLightbox('images/06-ranbval-multidevice-sessions.jpg', 'Multi-Device Session Registry: Live Browser, macOS & Android Audit Log')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/06-ranbval-multidevice-sessions.jpg" alt="Multi-Device Sessions Audit" />
+                        </div>
+                        <div class="phone-caption">
+                            <span>SESSION AUDIT</span> · Browser · macOS · Android
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alternating Core Showcase Row C: Mutual Streaks Analytics & People Discovery (2 Phones Left · Text Right) -->
+    <section class="section-separator" id="streaks-discovery">
+        <div class="wrapper">
+            <div class="showcase-block reverse">
+                <div class="showcase-text-col">
+                    <div class="showcase-eyebrow"><i class="fas fa-chart-simple"></i> RELATIONSHIP TELEMETRY · STREAK ANALYTICS &amp; DISCOVERY</div>
+                    <h2 class="showcase-h2 tech-only">Mutual Streaks Reciprocity, Visit Telemetry &amp; People Discovery</h2>
+                    <h2 class="showcase-h2 nt-only" style="display:none;">Track Loyal Friendships, Profile Visits &amp; Fast Search</h2>
+                    <p class="showcase-desc tech-only">
+                        Powered by Redis Sorted Sets and relational graph projections, Ranbval quantifies authentic connection reciprocity — surfacing strongest mutual streaks, profile visit asymmetry charts, unfollow timelines, and millisecond handle search.
+                    </p>
+                    <p class="showcase-desc nt-only" style="display:none;">
+                        Instead of confusing analytics, see clearly who visits your profile, who your very first friend was, full unfollow timelines, and search verified public profiles in a split second.
+                    </p>
+                    <ul class="showcase-feature-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Profile Visits &amp; Unfollow Timeline:</strong> Visualizes two-way profile exploration clusters, first-follower provenance, and filterable 7d / 30d unfollow history.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Sub-15ms People Discovery Index:</strong> Instantaneous handle lookup integrated with Redis follower graph synchronization and public profile cards.</li>
+                    </ul>
+                    <div class="showcase-tags">
+                        <span class="showcase-tag">Mutual Streaks</span>
+                        <span class="showcase-tag">Profile Visit Metrics</span>
+                        <span class="showcase-tag">Unfollow Ledger</span>
+                        <span class="showcase-tag">Redis People Search</span>
+                    </div>
+                </div>
+                <div class="showcase-media-col">
+                    <div class="phone-mockup" onclick="openLightbox('images/09-ranbval-mutual-streaks-reciprocity.jpg', 'Mutual Streaks & Profile Visits Analytics: Reciprocity Charts & Unfollow History')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/09-ranbval-mutual-streaks-reciprocity.jpg" alt="Mutual Streaks and Profile Visits Analytics" />
+                        </div>
+                        <div class="phone-caption">
+                            <span>VISIT ANALYTICS</span> · Streaks &amp; Audit
+                        </div>
+                    </div>
+                    <div class="phone-mockup" onclick="openLightbox('images/10-ranbval-explore-people-discovery.jpg', 'People Discovery & Handle Search: Fast Indexed Social Search')">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="images/10-ranbval-explore-people-discovery.jpg" alt="People Discovery Interface" />
+                        </div>
+                        <div class="phone-caption">
+                            <span>DISCOVERY</span> · Handle Search
                         </div>
                     </div>
                 </div>
@@ -1673,7 +2583,7 @@
         </div>
     </section>
 
-    <!-- Project Ownership & Founder Journey -->
+    <!-- Project Ownership & Architect Journey -->
     <section class="section-separator" id="ownership-impact">
         <div class="wrapper">
             <div class="ownership-box">
@@ -1717,35 +2627,223 @@
                 Ready to create an independent, sovereign enterprise system, complex distributed architecture, or next-generation AI ecosystem? Let&#39;s talk.
             </p>
             <div class="cta-btn-row">
-                <a href="mailto:contact@tariqdreams.tech" class="btn-primary">
+                <a href="mailto:ahsantariq0724@gmail.com" class="btn-primary">
                     <i class="fas fa-envelope"></i> Discuss Your Vision
                 </a>
-                <a href="https://wa.me/923000000000" target="_blank" class="btn-secondary">
-                    <i class="fab fa-whatsapp"></i> WhatsApp Chat
+                <a href="https://www.linkedin.com/in/ahsan-tariq-comp-engr/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <i class="fab fa-linkedin"></i> LinkedIn Profile
+                </a>
+                <a href="../index.html" class="btn-secondary">
+                    <i class="fas fa-th-large"></i> All Case Studies
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Full-Screen Lightbox Modal -->
+
+    <!-- Interactive 3D / 4D / 5D Engineering Telemetry Lab -->
+    <section class="lab-3d-section" id="lab-3d4d5d">
+        <div class="lab-container">
+            <div class="lab-header-wrap">
+                <span class="lab-eyebrow">INTERACTIVE 3D / 4D / 5D SUPER-APP ARCHITECTURE LAB</span>
+                <h2 class="lab-title">3D / 4D / 5D 16-Pillar Throughput & Zero-Trace Wipe Decay</h2>
+                <p class="lab-subtitle">Inspect <15ms polyglot performance across chat, AI voice proxies & arcade alongside cryptographic Zero-Trace ephemeral erasure dropping traces to 0 bytes.</p>
+            </div>
+            <div class="lab-grid-two">
+                <div data-lab-spec="ranbval-pillars-3d"></div>
+                <div data-lab-spec="ranbval-ephemeral-decay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full-Screen Lightbox Modal with Prev/Next Gallery Navigation -->
     <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox()">
+        <button class="lightbox-nav-btn lightbox-prev" type="button" onclick="event.stopPropagation(); navigateLightbox(-1);" aria-label="Previous screenshot">
+            <i class="fas fa-chevron-left"></i>
+        </button>
         <div class="lightbox-container" onclick="event.stopPropagation()">
             <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
             <img id="lightboxImg" src="" alt="Enlarged mobile screenshot" />
             <div class="lightbox-caption" id="lightboxCaption"></div>
+            <div class="lightbox-counter" id="lightboxCounter"></div>
         </div>
+        <button class="lightbox-nav-btn lightbox-next" type="button" onclick="event.stopPropagation(); navigateLightbox(1);" aria-label="Next screenshot">
+            <i class="fas fa-chevron-right"></i>
+        </button>
     </div>
 
-    <!-- Lightbox JavaScript -->
+    <!-- Interactive JavaScript (Dual View, Video Scrubber, 23-Screen Vault Filter, Comparison & Lightbox) -->
     <script>
+        // ─── 1. Dual-View Toggle (Technical vs Plain English) ─────────────────
+        const vtBtns = document.querySelectorAll('.vt-btn');
+        function setViewMode(mode) {
+            vtBtns.forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+            const techEls = document.querySelectorAll('.tech-only');
+            const ntEls = document.querySelectorAll('.nt-only');
+            if (mode === 'nt') {
+                techEls.forEach(el => el.style.display = 'none');
+                ntEls.forEach(el => el.style.display = '');
+            } else {
+                techEls.forEach(el => el.style.display = '');
+                ntEls.forEach(el => el.style.display = 'none');
+            }
+            try { localStorage.setItem('portfolio_view_mode', mode); } catch (e) {}
+        }
+        vtBtns.forEach(btn => btn.addEventListener('click', () => setViewMode(btn.dataset.mode)));
+        try {
+            if (localStorage.getItem('portfolio_view_mode') === 'nt') setViewMode('nt');
+        } catch (e) {}
+
+        // ─── 2. V2 Zero-Trace Interactive 7-Stage Frame Switcher ───────────────
+        const ztStages = [
+            {
+                src: 'images/17-ranbval-zero-trace-launch.jpg',
+                badge: '01 · 00:00s',
+                label: 'Zero-Trace Launch Shield',
+                caption: 'V2 Cut Frame 01 (00:00s): Launch Shield — RANBVAL Zero-Trace Privacy. Live Proof with Google Enclave OAuth'
+            },
+            {
+                src: 'images/18-ranbval-network-auth-handshake.jpg',
+                badge: '02 · 00:03s',
+                label: 'Network Enclave Handshake',
+                caption: 'V2 Cut Frame 02 (00:03s): Cryptographic Network Tunnel — Signing you into Ranbval Network'
+            },
+            {
+                src: 'images/19-ranbval-session-hydration-welcome.jpg',
+                badge: '03 · 00:06s',
+                label: 'Session State Hydration',
+                caption: 'V2 Cut Frame 03 (00:06s): Personalized Enclave State Hydration — @ahsantariq0724'
+            },
+            {
+                src: 'images/20-ranbval-zero-trace-chats-inbox.jpg',
+                badge: '04 · 00:09s',
+                label: 'Live Proof Chats Hub',
+                caption: 'V2 Cut Frame 04 (00:09s): Encrypted Chats Inbox with Live Proof Pill, Watermark Grid & Floating Emerald Dock'
+            },
+            {
+                src: 'images/21-ranbval-ephemeral-wipe-chat.jpg',
+                badge: '05 · 00:12s',
+                label: 'Auto-Wipe E2EE Thread',
+                caption: 'V2 Cut Frame 05 (00:12s): Zero-Trace E2EE Thread — Messages auto-wipe upon view with R read receipts & anti-leak matrix'
+            },
+            {
+                src: 'images/22-ranbval-hashed-phonebook-discovery.jpg',
+                badge: '06 · 00:15s',
+                label: 'Hashed Phonebook Sync',
+                caption: 'V2 Cut Frame 06 (00:15s): New Chat & Encrypted Phonebook Sync — Match phonebook contacts via encrypted hashes'
+            },
+            {
+                src: 'images/23-ranbval-live-notifications-drawer.jpg',
+                badge: '07 · 00:18s',
+                label: 'Live Privacy Notifications',
+                caption: 'V2 Cut Frame 07 (00:18s): Live Privacy Notifications Drawer — Welcome to Ranbval! Zero-trace privacy active & Invite Link Ready'
+            }
+        ];
+        let activeZtStageIdx = 0;
+        const ztSteps = document.querySelectorAll('#ztStepsList .zt-step-item');
+        const ztStageImg = document.getElementById('ztStageImg');
+        const ztStageBadge = document.getElementById('ztStageBadge');
+        const ztStageLabel = document.getElementById('ztStageLabel');
+
+        function selectZeroTraceStage(idx, el) {
+            const stage = ztStages[idx] || ztStages[0];
+            activeZtStageIdx = idx;
+            if (ztStageImg) ztStageImg.src = stage.src;
+            if (ztStageBadge) ztStageBadge.textContent = stage.badge;
+            if (ztStageLabel) ztStageLabel.textContent = stage.label;
+            ztSteps.forEach((step, sIdx) => step.classList.toggle('active', sIdx === idx || step === el));
+        }
+
+        function openActiveStageLightbox() {
+            const stage = ztStages[activeZtStageIdx] || ztStages[0];
+            openLightbox(stage.src, stage.caption);
+        }
+
+        // ─── 3. Problem vs Solution Interactive Comparison Filter ──────────────
+        function filterComparisonSocial(mode) {
+            const btnBoth = document.getElementById('btnSocialBoth');
+            const btnProb = document.getElementById('btnSocialProblem');
+            const btnSol = document.getElementById('btnSocialSolution');
+            const rows = document.querySelectorAll('#compareGridSocial .compare-row');
+
+            btnBoth.className = 'compare-toggle-btn';
+            btnProb.className = 'compare-toggle-btn';
+            btnSol.className = 'compare-toggle-btn';
+
+            if (mode === 'both') {
+                btnBoth.classList.add('active');
+                rows.forEach(r => {
+                    r.style.gridTemplateColumns = window.innerWidth <= 1024 ? '1fr' : '1fr 60px 1fr';
+                    r.querySelector('.side-problem').style.display = 'flex';
+                    r.querySelector('.side-solution').style.display = 'flex';
+                    const arr = r.querySelector('.compare-arrow-box');
+                    if (arr) arr.style.display = 'flex';
+                });
+            } else if (mode === 'problem') {
+                btnProb.classList.add('problem-active');
+                rows.forEach(r => {
+                    r.style.gridTemplateColumns = '1fr';
+                    r.querySelector('.side-problem').style.display = 'flex';
+                    r.querySelector('.side-solution').style.display = 'none';
+                    const arr = r.querySelector('.compare-arrow-box');
+                    if (arr) arr.style.display = 'none';
+                });
+            } else if (mode === 'solution') {
+                btnSol.classList.add('solution-active');
+                rows.forEach(r => {
+                    r.style.gridTemplateColumns = '1fr';
+                    r.querySelector('.side-problem').style.display = 'none';
+                    r.querySelector('.side-solution').style.display = 'flex';
+                    const arr = r.querySelector('.compare-arrow-box');
+                    if (arr) arr.style.display = 'none';
+                });
+            }
+        }
+
+        // ─── 5. Enhanced Lightbox Gallery (with Prev/Next Navigation) ──────────
+        let galleryItems = [];
+        let currentLightboxIdx = 0;
+
+        function buildGalleryIndex() {
+            const seen = new Set();
+            galleryItems = [];
+            document.querySelectorAll('.phone-mockup[onclick*="openLightbox"]').forEach(el => {
+                const attr = el.getAttribute('onclick') || '';
+                const m = attr.match(/openLightbox\(\s*'([^']+)'\s*,\s*'([^']*)'\s*\)/);
+                if (m && !seen.has(m[1])) {
+                    seen.add(m[1]);
+                    galleryItems.push({ src: m[1], caption: m[2] });
+                }
+            });
+        }
+        buildGalleryIndex();
+
         function openLightbox(src, caption) {
+            if (!galleryItems.length) buildGalleryIndex();
+            const idx = galleryItems.findIndex(g => g.src === src);
+            currentLightboxIdx = idx >= 0 ? idx : 0;
+            renderLightboxSlide(src, caption);
+        }
+
+        function renderLightboxSlide(src, caption) {
             const modal = document.getElementById('lightboxModal');
             const img = document.getElementById('lightboxImg');
             const cap = document.getElementById('lightboxCaption');
+            const counter = document.getElementById('lightboxCounter');
             img.src = src;
             cap.innerText = caption;
+            if (counter && galleryItems.length > 0) {
+                counter.innerText = `Screen ${currentLightboxIdx + 1} of ${galleryItems.length} · Use ← / → arrow keys to browse`;
+            }
             modal.classList.add('active');
             document.body.style.overflow = 'hidden';
+        }
+
+        function navigateLightbox(dir) {
+            if (!galleryItems.length) return;
+            currentLightboxIdx = (currentLightboxIdx + dir + galleryItems.length) % galleryItems.length;
+            const item = galleryItems[currentLightboxIdx];
+            renderLightboxSlide(item.src, item.caption);
         }
 
         function closeLightbox() {
@@ -1755,10 +2853,16 @@
         }
 
         document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') {
-                closeLightbox();
-            }
+            const modal = document.getElementById('lightboxModal');
+            if (!modal.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            else if (e.key === 'ArrowRight') navigateLightbox(1);
+            else if (e.key === 'ArrowLeft') navigateLightbox(-1);
         });
     </script>
+    <script src="../../assets/js/research-3d4d5d-lab.js"></script>
+    <script src="../../assets/js/case-study-3d4d5d-specs.js"></script>
+    <script src="../../assets/js/concept-3d-meshes.js"></script>
+    <script src="../../assets/js/concept-3d-banner.js"></script>
 </body>
 </html>
