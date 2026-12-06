@@ -13,6 +13,7 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/research-3d4d5d-lab.css">
 
     <style>
         :root {
@@ -644,6 +645,7 @@
             .hero-title { font-size: 2.1rem; }
         }
     </style>
+    <link rel="stylesheet" href="../../assets/css/concept-3d-banner.css">
 </head>
 <body>
 
@@ -739,6 +741,13 @@
             </div>
         </div>
     </header>
+
+    <!-- Interactive 3D Concept Architecture Banner (Pure Project Idea, Zero Stats) -->
+    <section class="c3d-hero-section" id="concept-3d-banner">
+        <div class="c3d-container">
+            <div data-concept-banner="hector-quadrotor-uav"></div>
+        </div>
+    </section>
 
     <!-- Master Architecture Section -->
     <section class="section-separator" id="flight-architecture">
@@ -1047,6 +1056,47 @@ if __name__ == '__main__':
         </div>
     </section>
 
+    <!-- Interactive 3D / 4D / 5D Flight & Corridor Simulation Lab -->
+    <section class="section-separator lab-3d-section" id="lab-3d4d5d">
+        <div class="wrapper">
+            <div class="lab-header-wrap">
+                <span class="lab-eyebrow"><i class="fas fa-cubes"></i> Interactive 3D / 4D / 5D 6-DOF Flight &amp; Assistive Lab</span>
+                <h2 class="lab-title">Live 3D Quadrotor Waypoint Helix, 4D Flight Playback &amp; 5D Doorway Safety Field</h2>
+                <p class="lab-subtitle">
+                    Press <strong>4D Play</strong> on the left to fly the 6-DOF Hector Quadrotor through its stabilized figure-8 flight path locking altitude within <strong>&lt;0.05m error (vs &gt;1.5m manual RC drift)</strong>, and rotate the hospital doorway safety barrier keeping <strong>10cm assistive wheelchair clearance</strong> on the right.
+                </p>
+            </div>
+
+            <div class="lab-grid-two">
+                <div data-lab-spec="hector-flight"></div>
+                <div data-lab-spec="hector-wheelchair"></div>
+            </div>
+
+            <div class="lab-plates-grid">
+                <div class="lab-plate-card" onclick="openLightbox('images/07-hector-3d4d5d-flight-trajectory.jpg', 'Fig 07 · 5D 6-DOF Hector Quadrotor Autonomous Waypoint Trajectory, 100 Hz Cascade PID &amp; <0.05m Sonar/Baro EKF Lock')">
+                    <img src="images/07-hector-3d4d5d-flight-trajectory.jpg" alt="Hector Quadrotor 3D 4D 5D Flight Trajectory">
+                    <div class="lab-plate-cap">
+                        <div>
+                            <strong>Fig 07 · 5D 6-DOF Quadrotor Flight &amp; Altitude Lock</strong>
+                            <span>100 Hz Attitude Loop · &lt;0.05m Altitude Error · Gazebo ODE Physics</span>
+                        </div>
+                        <i class="fas fa-expand-alt" style="color:var(--cyan);"></i>
+                    </div>
+                </div>
+                <div class="lab-plate-card" onclick="openLightbox('images/08-wheelchair-3d4d5d-corridor-clearance.jpg', 'Fig 08 · 3D/4D Smart Wheelchair Hospital Corridor Repulsion Barrier &amp; Guaranteed 10cm Doorway Clearance')">
+                    <img src="images/08-wheelchair-3d4d5d-corridor-clearance.jpg" alt="Smart Wheelchair 3D Corridor Safety Envelope">
+                    <div class="lab-plate-cap">
+                        <div>
+                            <strong>Fig 08 · 3D Assistive Corridor &amp; Doorway Clearance Field</strong>
+                            <span>100% Safe Door Passage · Guaranteed 10cm Standoff Buffer</span>
+                        </div>
+                        <i class="fas fa-expand-alt" style="color:var(--cyan);"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Technical Specs & Tools -->
     <section class="section-separator" id="specs">
         <div class="wrapper">
@@ -1171,5 +1221,8 @@ if __name__ == '__main__':
             }
         });
     </script>
+    <script src="../../assets/js/research-3d4d5d-lab.js"></script>
+    <script src="../../assets/js/concept-3d-meshes.js"></script>
+    <script src="../../assets/js/concept-3d-banner.js"></script>
 </body>
 </html>

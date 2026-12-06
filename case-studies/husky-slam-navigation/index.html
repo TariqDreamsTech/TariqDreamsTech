@@ -13,6 +13,7 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/research-3d4d5d-lab.css">
 
     <style>
         :root {
@@ -644,6 +645,7 @@
             .hero-title { font-size: 2.1rem; }
         }
     </style>
+    <link rel="stylesheet" href="../../assets/css/concept-3d-banner.css">
 </head>
 <body>
 
@@ -739,6 +741,13 @@
             </div>
         </div>
     </header>
+
+    <!-- Interactive 3D Concept Architecture Banner (Pure Project Idea, Zero Stats) -->
+    <section class="c3d-hero-section" id="concept-3d-banner">
+        <div class="c3d-container">
+            <div data-concept-banner="husky-slam-navigation"></div>
+        </div>
+    </section>
 
     <!-- Master Architecture Section -->
     <section class="section-separator" id="architecture">
@@ -1112,6 +1121,47 @@
         </div>
     </section>
 
+    <!-- Interactive 3D / 4D / 5D Costmap & Odometry Telemetry Lab -->
+    <section class="section-separator lab-3d-section" id="lab-3d4d5d">
+        <div class="wrapper">
+            <div class="lab-header-wrap">
+                <span class="lab-eyebrow" style="background: rgba(245, 158, 11, 0.12); border-color: rgba(245, 158, 11, 0.35); color: #f59e0b;"><i class="fas fa-cubes"></i> Interactive 3D / 4D / 5D SLAM Simulation Lab</span>
+                <h2 class="lab-title">Interactive 3D Inflation Costmap Valley, 4D Dijkstra Replay &amp; 5D Drift Suppression</h2>
+                <p class="lab-subtitle">
+                    Rotate the 3D terrain around Clearpath Husky A200&rsquo;s dual-layer obstacle inflation hills, press <strong>4D Play</strong> to watch the rover navigate along Dijkstra&rsquo;s global valley path at <strong>50 Hz</strong>, and inspect how kinematic calibration crushes <strong>&gt;35&deg; skid-steer drift down to &lt;1.2%</strong>.
+                </p>
+            </div>
+
+            <div class="lab-grid-two">
+                <div data-lab-spec="husky-costmap"></div>
+                <div data-lab-spec="husky-odometry"></div>
+            </div>
+
+            <div class="lab-plates-grid">
+                <div class="lab-plate-card" onclick="openLightbox('images/06-husky-3d4d5d-costmap-trajectory.jpg', 'Fig 06 · 3D Dual-Layer Obstacle Inflation Potential Surface &amp; 4D Dijkstra Global Trajectory Replay on Clearpath Husky A200')">
+                    <img src="images/06-husky-3d4d5d-costmap-trajectory.jpg" alt="Husky 3D SLAM Costmap Terrain">
+                    <div class="lab-plate-cap">
+                        <div>
+                            <strong>Fig 06 · 3D SLAM Costmap Terrain &amp; 4D Dijkstra Path</strong>
+                            <span>20mm Gmapping Grid · 50 Hz Odometry (&lt;28% CPU) · &lt;12ms Replan</span>
+                        </div>
+                        <i class="fas fa-expand-alt" style="color:var(--amber);"></i>
+                    </div>
+                </div>
+                <div class="lab-plate-card" onclick="openLightbox('images/07-husky-3d4d5d-odometry-calibration-manifold.jpg', 'Fig 07 · 5D Skid-Steer Odometry Calibration Manifold: Uncalibrated >35° Drift vs Calibrated <1.2% RBPF SLAM')">
+                    <img src="images/07-husky-3d4d5d-odometry-calibration-manifold.jpg" alt="Husky 5D Odometry Calibration Manifold">
+                    <div class="lab-plate-cap">
+                        <div>
+                            <strong>Fig 07 · 5D Skid-Steer Drift Suppression Manifold</strong>
+                            <span>Calibrated Track Width 1.07025m · 35&deg; Uncompensated &rarr; &lt;1.2% Drift</span>
+                        </div>
+                        <i class="fas fa-expand-alt" style="color:var(--amber);"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Technical Specs & Tools -->
     <section class="section-separator" id="specs">
         <div class="wrapper">
@@ -1236,5 +1286,8 @@
             }
         });
     </script>
+    <script src="../../assets/js/research-3d4d5d-lab.js"></script>
+    <script src="../../assets/js/concept-3d-meshes.js"></script>
+    <script src="../../assets/js/concept-3d-banner.js"></script>
 </body>
 </html>

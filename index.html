@@ -11,6 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="style.css" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<link href="assets/css/research-3d4d5d-lab.css" rel="stylesheet"/>
 </head>
 <body>
 <!-- Scroll Progress -->
@@ -87,7 +88,7 @@
 <nav class="navbar">
 <a class="logo" href="#">AT.</a>
 <ul class="nav-links">
-<li><a href="#about">About</a></li>
+<li><a href="#achievements">Telemetry</a></li>
 <li><a href="#clients">Clients</a></li>
 <li><a href="#projects">Case Studies / Projects</a></li>
 <li><a href="#products">Products</a></li>
@@ -110,7 +111,7 @@
 </header>
 <!-- Mobile Nav Drawer -->
 <nav class="mobile-nav"><div class="mobile-toggle-wrapper" style="padding: 12px 20px; border-bottom: 1px solid rgba(255,255,255,0.08);"><div class="view-toggle-pill" id="viewToggleMobile" style="margin: 0; width: 100%; justify-content: center;"><button class="vt-btn active" data-mode="tech"><i class="fas fa-code"></i> Technical</button><button class="vt-btn" data-mode="nt"><i class="fas fa-user-friends"></i> Plain English</button></div></div>
-<a href="#about">About</a>
+<a href="#achievements">Telemetry</a>
 <a href="#clients">Clients</a>
 <a href="#projects">Case Studies / Projects</a>
 <a href="#products">Products</a>
@@ -159,343 +160,528 @@ I build smart computer systems that make businesses run on their own — no manu
 </div>
 </div>
 </section>
-<!-- Achievements -->
-<section class="achievements-section section" id="achievements">
-<div class="container">
-<div class="achievements-wrapper">
-<a class="achievement-card reveal" href="https://leetcode.com/u/ahsantariq7/" target="_blank" title="View LeetCode Profile">
-<div class="icon-box"><i class="fas fa-code"></i></div>
-<div class="achievement-content tech-only">
-<h3>LeetCode</h3>
-<span class="highlight">81 Problems Solved</span>
-<span class="achievement-sub">Algorithms &amp; DSA</span>
-</div><div class="achievement-content nt-only" style="display:none;"><h3>Logic &amp; Puzzles</h3><span class="highlight">81 Difficult Problems Solved</span><span class="achievement-sub">Proven ability to solve complex logical challenges</span></div>
-</a>
-<a class="achievement-card reveal" href="https://www.kaggle.com/engrahsantariq" target="_blank" title="View Kaggle Profile">
-<div class="icon-box"><i class="fab fa-kaggle"></i></div>
-<div class="achievement-content tech-only">
-<h3>Kaggle Competitions</h3>
-<span class="highlight">Expert Rank</span>
-<span class="achievement-sub">Top Solved ML Solutions</span>
-</div><div class="achievement-content nt-only" style="display:none;"><h3>AI &amp; Data Prediction</h3><span class="highlight">Global Expert Rank</span><span class="achievement-sub">World-class predictive modeling and analytics</span></div>
-</a>
-<a class="achievement-card reveal" href="#reviewer" title="View Peer Reviewer Credentials">
-<div class="icon-box"><i class="fas fa-certificate"></i></div>
-<div class="achievement-content tech-only">
-<h3>Academic Peer Reviewer</h3>
-<span class="highlight">5+ Journals · 1 Book</span>
-<span class="achievement-sub">WoS Verified Reviews</span>
-</div><div class="achievement-content nt-only" style="display:none;"><h3>Scientific Peer Reviewer</h3><span class="highlight">5 International Journals &amp; 1 Book</span><span class="achievement-sub">Trusted by global journals to evaluate scientific papers</span></div>
-</a>
-<a class="achievement-card reveal" href="#publications" title="View Research Publications">
-<div class="icon-box"><i class="fas fa-book-open"></i></div>
-<div class="achievement-content tech-only">
-<h3>Research Publications</h3>
-<span class="highlight">6 Papers &amp; Preprints</span>
-<span class="achievement-sub">JISRC · Zenodo DOI</span>
-</div><div class="achievement-content nt-only" style="display:none;"><h3>Published Discoveries</h3><span class="highlight">6 Published Scientific Papers</span><span class="achievement-sub">Original research in AI safety, security &amp; robotics</span></div>
-</a>
-<a class="achievement-card reveal" href="https://pypi.org/user/ahsantariq7/" target="_blank" title="Open-source packages: ranbval-sdk, emotion-analysis, isgc (PyPI &amp; npm)">
-<div class="icon-box"><i class="fab fa-python"></i></div>
-<div class="achievement-content tech-only">
-<h3>PyPI &amp; npm Packages</h3>
-<span class="highlight">11,500+ Downloads</span>
-<span class="achievement-sub">ranbval-sdk · emotion · isgc</span>
-</div><div class="achievement-content nt-only" style="display:none;"><h3>Public Software Tools</h3><span class="highlight">11,500+ Global Downloads</span><span class="achievement-sub">Tools built by me used by companies and developers</span></div>
-</a>
-<a class="achievement-card reveal" href="#projects" title="View Production Deployments">
-<div class="icon-box"><i class="fas fa-rocket"></i></div>
-<div class="achievement-content tech-only">
-<h3>Production Systems</h3>
-<span class="highlight">20+ Systems Shipped</span>
-<span class="achievement-sub">B2B Enterprise &amp; B2C Apps</span>
-</div><div class="achievement-content nt-only" style="display:none;"><h3>Live Business Systems</h3><span class="highlight">20+ Real Systems Shipped</span><span class="achievement-sub">Actively running businesses in the USA, UK &amp; Europe</span></div>
-</a>
-</div>
-</div>
-</section>
-<!-- About -->
-<section class="section" id="about">
-<div class="container">
+<!-- Achievements: Pinned Scroll-Driven Engineering Telemetry Spotlight -->
+<section class="section achievements-section" id="achievements">
+<div class="container achievements-head-wrap">
 <div class="section-header reveal">
-<h2 class="section-title tech-only">Professional Summary</h2>
-<h2 class="section-title nt-only" style="display:none;">Who I Am &amp; What I Do</h2>
+<span class="clients-pill-label tech-only"><i class="fas fa-satellite-dish"></i> Verified Signal Archive</span>
+<span class="clients-pill-label nt-only" style="display:none;"><i class="fas fa-award"></i> Verified Track Record</span>
+<h2 class="section-title tech-only">Engineering Telemetry</h2>
+<h2 class="section-title nt-only" style="display:none;">Verified Impact &amp; Numbers</h2>
 <div class="line"></div>
-</div>
-<div class="about-content">
-<!-- Technical paragraphs -->
-<p class="reveal tech-only">
-AI/ML Engineer and Forward Deployed Engineer — pioneering autonomous multi-agent workflows, intelligent accounting &amp; bookkeeping automations, zero-trust cryptographic secrets vaults, and production microservices. Proven track record of taking complex zero-to-production systems from concept to global delivery, driving high-impact solutions across both <strong>Enterprise B2B client architectures</strong> (multi-tenant ERP portals, real-time NetSuite synchronization, fleet telematics, and automated merchant lifecycle engines) and <strong>consumer-facing B2C applications</strong> (real-time avatar intelligence, automated video-to-shorts creators, and cross-platform mobile apps) for international clients across the US, UK, and Europe.
-</p>
-<p class="reveal tech-only">
-Deep engineering foundation rooted in Computer Systems Engineering, bridging <strong>Autonomous Robotics &amp; Embedded Systems (ROS / ROS2 node architectures, sensor fusion, Byzantine-resilient perception)</strong> with modern <strong>Generative AI &amp; LLMOps</strong>. Expert in orchestrating multi-agent state machines via LangGraph and LangChain, optimizing production LLM throughput using explicit Gemini context caching (slashing token latency by 85%), deploying hybrid dense/sparse RAG pipelines (Pinecone, MongoDB Atlas), and training deep computer vision models across PyTorch, OpenCV, and zero-shot CLIP.
-</p>
-<p class="reveal tech-only">
-Champion of disciplined engineering velocity and agile execution, seamlessly leading cross-functional development cycles through <strong>Jira, Trello, Linear, Asana, Monday.com, ClickUp, and Notion</strong>. Crafts high-throughput data platforms with live NetSuite ERP SuiteQL pipelines, Celery Beat schedulers, and Redis streaming mirrors feeding PostgreSQL 18. Architect of auto-scaling microservices on <strong>GCP Cloud Run</strong>, Docker multi-stage containerization, automated Cloud Build CI/CD, and repository-bound cryptographic token validation SDKs.
-</p>
-<!-- Non-technical paragraphs -->
-<p class="reveal nt-only" style="display:none;">
-I'm <strong>Ahsan Tariq</strong> — I build smart computer programs that run businesses automatically, without people having to do boring, repetitive work. I started my own company called <strong>Ranbval</strong>, and I co-built <strong><a class="accent-link" href="https://www.volvexer.com/" target="_blank">Volvexer</a></strong> — a service that helps businesses in the USA, UK, Australia, and Pakistan manage their money, taxes, and accounts automatically.
-</p>
-<p class="reveal nt-only" style="display:none;">
-Think of what I do like this: imagine a business where employees have to manually check emails, fill spreadsheets, approve documents, and send reports every day. I come in and build a system that does all of that by itself — 24 hours a day, with no mistakes, no breaks, and no salary. I use Artificial Intelligence (AI) to teach computers to understand problems and solve them on their own.
-</p>
-<p class="reveal nt-only" style="display:none;">
-I've worked with over <strong>23 companies</strong> across the US, UK, and Europe — from small startups to large businesses. My clients trust me to understand their biggest problems and come back with a working solution, not just a plan. Everything I build is real, live, and already running in the real world.
-</p>
-<div class="about-highlights reveal tech-only">
-<div class="about-highlight-card">
-<i class="fas fa-briefcase"></i>
-<div>
-<h4>B2B &amp; B2C Delivery</h4>
-<p>Enterprise ERP portals, merchant onboarding, SaaS, &amp; consumer AI apps</p>
+<p class="section-subtitle tech-only">Live open-source adoption, competitive benchmarks, shipped enterprise platforms, peer-review audits, and published research tracked in real time.</p>
+<p class="section-subtitle nt-only" style="display:none;">Scroll through each verified number below to see real software downloads, coding ranks, live company platforms, and published science.</p>
 </div>
 </div>
-<div class="about-highlight-card">
-<i class="fas fa-tasks"></i>
-<div>
-<h4>Agile Project Management</h4>
-<p>Jira, Trello, Linear, Asana, Monday.com, ClickUp &amp; Notion</p>
+<div class="achievements-sticky-track" id="achievementsTrack">
+<div class="achievements-sticky-pin">
+<div class="container">
+<div class="spotlight-frame" id="statSpotlightFrame" style="--spot-accent: #ffba49; --spot-sec: #34d399;">
+<div aria-hidden="true" class="spot-sheen"></div>
+<div class="spotlight-topbar">
+<div class="spotlight-status">
+<span class="spotlight-pulse"></span>
+<span class="tech-only">Telemetry<span class="spot-status-ext"> Spotlight · Scroll to Step</span></span>
+<span class="nt-only" style="display:none;">Track Record<span class="spot-status-ext"> · Scroll to Step</span></span>
+</div>
+<div class="spotlight-topbar-right">
+<span class="spot-hud-code" id="spotHudCode">SYS-01 // PYPI+NPM</span>
+<div class="spot-step-ctrl" role="group" aria-label="Step controls">
+<button aria-label="Previous metric" class="spot-nav-btn" id="spotPrevBtn" title="Previous metric" type="button"><i class="fas fa-chevron-left"></i></button>
+<span class="spotlight-counter-badge" id="spotCounterBadge">01 / 06</span>
+<button aria-label="Next metric" class="spot-nav-btn" id="spotNextBtn" title="Next metric" type="button"><i class="fas fa-chevron-right"></i></button>
+</div>
+<a class="spotlight-skip-btn" href="#clients" title="Jump past telemetry spotlight to International Clients">Skip <i class="fas fa-arrow-down"></i></a>
 </div>
 </div>
-<div class="about-highlight-card">
-<i class="fab fa-python" style="color: #38bdf8;"></i>
-<div>
-<h4>Python &amp; AI Systems Architecture</h4>
-<p>Python 3.12+, FastAPI, PyTorch, Multi-Agent Systems, LLMOps &amp; Microservices</p>
+<div class="spotlight-stage">
+<canvas aria-hidden="true" class="spot-bg-canvas" id="spotKineticCanvas"></canvas>
+<div aria-hidden="true" class="spot-stage-grid"></div>
+<!-- Slide 01: PyPI & npm Packages (54,300+ Downloads) -->
+<article class="spotlight-slide is-active" data-accent="#ffba49" data-code="SYS-01 // PYPI+NPM" data-sec="#34d399" data-step="0" data-viz="packages">
+<span aria-hidden="true" class="spot-watermark">01</span>
+<div class="spot-left">
+<span class="spot-kicker"><i class="fab fa-python"></i> OPEN-SOURCE PACKAGES · PYPI &amp; NPM</span>
+<div class="spot-big-num" data-target="54300" data-suffix="+">54,300+</div>
+<h2 class="spot-headline tech-only">Global Developer Downloads</h2>
+<h2 class="spot-headline nt-only" style="display:none;">Software Tool Downloads Worldwide</h2>
+<p class="spot-desc tech-only">Production cryptographic secret vaults (<code>ranbval-sdk</code>), academic analytics (<code>isgc</code>), and NLP affective engines (<code>emotion-analysis</code>) trusted across CI/CD pipelines globally.</p>
+<p class="spot-desc nt-only" style="display:none;">My open-source security and data analysis libraries have been downloaded over 54,300 times by engineers and companies worldwide.</p>
+<a class="spot-cta-btn" href="https://pepy.tech/projects/ranbval-sdk?timeRange=threeMonths&amp;category=version&amp;includeCIDownloads=true&amp;granularity=weekly&amp;viewType=line&amp;versions=Total%2C4.*%2C3.*" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-chart-line"></i> Inspect Live Pepy.tech Analytics <i class="fas fa-arrow-up-right-from-square"></i>
+</a>
+</div>
+<div class="spot-right">
+<div class="spot-panel-title"><i class="fas fa-cubes"></i> Verified Package Adoption</div>
+<div class="spot-metric-rows">
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>ranbval-sdk (31.5k PyPI + 2.0k npm)</span><strong>33,500+</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 94%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>isgc · Academic Engine (PyPI v1.0.2)</span><strong>12,700+</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 58%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>emotion-analysis · FRNN NLP (v0.1.6)</span><strong>8,100+</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 42%;"></div></div>
 </div>
 </div>
-<div class="about-highlight-card">
-<i class="fas fa-globe-americas"></i>
-<div>
-<h4>Global Client Delivery</h4>
-<p>International clients across US, UK, Europe, &amp; worldwide</p>
+<div class="spot-chip-row">
+<a class="spot-mini-link" href="https://pepy.tech/projects/ranbval-sdk?timeRange=threeMonths&amp;category=version&amp;includeCIDownloads=true&amp;granularity=weekly&amp;viewType=line&amp;versions=Total%2C4.*%2C3.*" rel="noopener noreferrer" target="_blank">pepy/ranbval-sdk ↗</a>
+<a class="spot-mini-link" href="https://pepy.tech/projects/isgc" rel="noopener noreferrer" target="_blank">pepy/isgc ↗</a>
+<a class="spot-mini-link" href="https://pepy.tech/projects/emotion-analysis" rel="noopener noreferrer" target="_blank">pepy/emotion ↗</a>
 </div>
 </div>
+</article>
+<!-- Slide 02: LeetCode (103 Problems Solved) -->
+<article class="spotlight-slide" data-accent="#ff9f43" data-code="SYS-02 // DSA·ALGO" data-sec="#ff6b6b" data-step="1" data-viz="leetcode">
+<span aria-hidden="true" class="spot-watermark">02</span>
+<div class="spot-left">
+<span class="spot-kicker"><i class="fas fa-code"></i> ALGORITHMS &amp; DATA STRUCTURES · LEETCODE</span>
+<div class="spot-big-num" data-target="103" data-suffix="">103</div>
+<h2 class="spot-headline tech-only">Problems Solved · Beats 80.7%</h2>
+<h2 class="spot-headline nt-only" style="display:none;">Algorithmic Challenges Solved</h2>
+<p class="spot-desc tech-only">Verified algorithmic rigor spanning graphs, dynamic programming, greedy optimization, and range queries with <strong>66.5% acceptance</strong> across 161 submissions.</p>
+<p class="spot-desc nt-only" style="display:none;">Proven logical problem-solving rating outperforming 80.7% of peers on coding benchmarks.</p>
+<a class="spot-cta-btn" href="https://leetcode.com/u/ahsantariq7/" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-terminal"></i> Open LeetCode Profile <i class="fas fa-arrow-up-right-from-square"></i>
+</a>
 </div>
-<div class="about-highlights reveal nt-only" style="display:none;">
-<div class="about-highlight-card">
-<i class="fas fa-lightbulb"></i>
-<div>
-<h4>I Solve Real Problems</h4>
-<p>I look at a business, find what wastes time or money, and build a system to fix it automatically</p>
+<div class="spot-right">
+<div class="spot-panel-title"><i class="fas fa-chart-bar"></i> Difficulty Breakdown (29 Easy · 66 Med · 8 Hard)</div>
+<div class="spot-metric-rows">
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Medium Algorithms (Core Production DSA)</span><strong>66 Solved</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 84%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Easy Foundations &amp; Arrays</span><strong>29 Solved</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 52%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Hard Graph / Range Query Problems</span><strong>8 Solved</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 28%;"></div></div>
 </div>
 </div>
-<div class="about-highlight-card">
-<i class="fas fa-robot"></i>
-<div>
-<h4>I Build AI Systems</h4>
-<p>My programs use Artificial Intelligence to make decisions on their own — like a smart employee who never sleeps</p>
+<div class="spot-chip-row">
+<span class="spot-mini-tag">66.5% Accept</span>
+<span class="spot-mini-tag">161 Submissions</span>
+<span class="spot-mini-tag">Top 19.3%</span>
 </div>
 </div>
-<div class="about-highlight-card">
-<i class="fas fa-globe-americas"></i>
-<div>
-<h4>International Clients</h4>
-<p>I've worked with businesses in the USA, UK, Europe, and Pakistan — all from my laptop, remotely</p>
+</article>
+<!-- Slide 03: Production Systems (24+ Shipped) -->
+<article class="spotlight-slide" data-accent="#ff6b6b" data-code="SYS-03 // PROD·OPS" data-sec="#ffba49" data-step="2" data-viz="systems">
+<span aria-hidden="true" class="spot-watermark">03</span>
+<div class="spot-left">
+<span class="spot-kicker"><i class="fas fa-rocket"></i> PRODUCTION SYSTEMS · US, UK &amp; EUROPE</span>
+<div class="spot-big-num" data-target="24" data-suffix="+">24+</div>
+<h2 class="spot-headline tech-only">End-to-End Systems Shipped</h2>
+<h2 class="spot-headline nt-only" style="display:none;">Live Commercial Systems Shipped</h2>
+<p class="spot-desc tech-only">Full zero-to-production ownership across multi-agent AI orchestrators, NetSuite cold-chain ERPs (<strong>$141.3M</strong> active cargo), voice telephony, and ROS autonomous robotics.</p>
+<p class="spot-desc nt-only" style="display:none;">Real software platforms actively powering logistics, legal clinics, finance teams, and AI voice receptionists worldwide.</p>
+<a class="spot-cta-btn" href="case-studies/index.html">
+<i class="fas fa-layer-group"></i> Explore All 24 Case Studies <i class="fas fa-arrow-right"></i>
+</a>
+</div>
+<div class="spot-right">
+<div class="spot-panel-title"><i class="fas fa-server"></i> Shipped System Verticals</div>
+<div class="spot-metric-rows">
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Autonomous AI Agents, RAG &amp; Voice AI</span><strong>11 Systems</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 88%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Enterprise ERP, FinTech &amp; Cloud Ops</span><strong>8 Platforms</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 68%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>AI Research &amp; ROS / ROS2 Robotics</span><strong>5 Systems</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 48%;"></div></div>
 </div>
 </div>
-<div class="about-highlight-card">
-<i class="fas fa-check-circle"></i>
-<div>
-<h4>Real, Working Results</h4>
-<p>Everything I build is live and working today — not just ideas on paper. 23+ real systems shipped</p>
+<div class="spot-chip-row">
+<a class="spot-mini-link" href="case-studies/ambica-dovetail/index.html">$141.3M ERP →</a>
+<a class="spot-mini-link" href="case-studies/ranbval-social/index.html">16-Pillar App →</a>
+<a class="spot-mini-link" href="case-studies/jericho-ai-multicloud/index.html">5-Cloud Swarm →</a>
 </div>
+</div>
+</article>
+<!-- Slide 04: Kaggle Competitions (Expert Rank) -->
+<article class="spotlight-slide" data-accent="#38bdf8" data-code="SYS-04 // ML·KAGGLE" data-sec="#ffba49" data-step="3" data-viz="kaggle">
+<span aria-hidden="true" class="spot-watermark">04</span>
+<div class="spot-left">
+<span class="spot-kicker"><i class="fab fa-kaggle"></i> COMPETITIVE MACHINE LEARNING · KAGGLE</span>
+<div class="spot-big-num">EXPERT</div>
+<h2 class="spot-headline tech-only">Kaggle Competitions Rank</h2>
+<h2 class="spot-headline nt-only" style="display:none;">Global Data Science Expert</h2>
+<p class="spot-desc tech-only">Recognized among top global ML practitioners for disciplined cross-validation, high-signal feature engineering, and medal-winning gradient boosting &amp; vision ensembles.</p>
+<p class="spot-desc nt-only" style="display:none;">Ranked Kaggle Expert for building highly accurate predictive machine learning models in global competitions.</p>
+<a class="spot-cta-btn" href="https://www.kaggle.com/engrahsantariq" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-kaggle"></i> View Kaggle Profile <i class="fas fa-arrow-up-right-from-square"></i>
+</a>
+</div>
+<div class="spot-right">
+<div class="spot-panel-title"><i class="fas fa-award"></i> Competitive ML Strengths</div>
+<div class="spot-metric-rows">
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Gradient Boosted &amp; Tabular Ensembles</span><strong>Expert Tier</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 92%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>PyTorch Vision &amp; Domain Validation</span><strong>Top Solved</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 85%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Leak-Free OOF Ensembling Discipline</span><strong>Verified</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 96%;"></div></div>
+</div>
+</div>
+<div class="spot-chip-row">
+<span class="spot-mini-tag">XGBoost · LightGBM · CatBoost</span>
+<span class="spot-mini-tag">PyTorch Deep Vision</span>
+</div>
+</div>
+</article>
+<!-- Slide 05: Academic Peer Reviewer (5+ Journals · 1 Book) -->
+<article class="spotlight-slide" data-accent="#fde68a" data-code="SYS-05 // WOS·AUDIT" data-sec="#ffba49" data-step="4" data-viz="reviewer">
+<span aria-hidden="true" class="spot-watermark">05</span>
+<div class="spot-left">
+<span class="spot-kicker"><i class="fas fa-certificate"></i> WEB OF SCIENCE VERIFIED · PEER REVIEW</span>
+<div class="spot-big-num">5+ · 1</div>
+<h2 class="spot-headline tech-only">International Journals &amp; Book Reviewed</h2>
+<h2 class="spot-headline nt-only" style="display:none;">Invited International Science Reviewer</h2>
+<p class="spot-desc tech-only">Invited to audit manuscript rigor, experimental reproducibility, and statistical soundness for Q1/Q2 international scientific journals and academic texts.</p>
+<p class="spot-desc nt-only" style="display:none;">Trusted by respected global science journals and publishers to verify other researchers' AI &amp; engineering discoveries.</p>
+<a class="spot-cta-btn" href="#reviewer">
+<i class="fas fa-scroll"></i> Jump to Reviewer Certificates <i class="fas fa-arrow-down"></i>
+</a>
+</div>
+<div class="spot-right">
+<div class="spot-panel-title"><i class="fas fa-university"></i> Publisher &amp; Verification Scope</div>
+<div class="spot-metric-rows">
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Peer-Reviewed SCI / Scopus Journals</span><strong>5+ Journals</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 90%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Full Academic Technical Book Reviewed</span><strong>1 Book</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 75%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Web of Science (WoS) Audit Record</span><strong>100% Verified</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 100%;"></div></div>
+</div>
+</div>
+<div class="spot-chip-row">
+<span class="spot-mini-tag">Elsevier · IEEE · Springer · Wiley</span>
+<span class="spot-mini-tag">WoS Verified</span>
+</div>
+</div>
+</article>
+<!-- Slide 06: Research Publications (6 Papers & Preprints) -->
+<article class="spotlight-slide" data-accent="#c084fc" data-code="SYS-06 // RESEARCH" data-sec="#ffba49" data-step="5" data-viz="papers">
+<span aria-hidden="true" class="spot-watermark">06</span>
+<div class="spot-left">
+<span class="spot-kicker"><i class="fas fa-book-open"></i> PUBLISHED SCIENTIFIC WORK · JISRC &amp; ZENODO</span>
+<div class="spot-big-num" data-target="6" data-suffix="">6</div>
+<h2 class="spot-headline tech-only">Research Papers &amp; Preprints</h2>
+<h2 class="spot-headline nt-only" style="display:none;">Published Scientific Breakthroughs</h2>
+<p class="spot-desc tech-only">Original empirical research across Byzantine-robust federated driving (<strong>TAG</strong>), MVTec industrial vision benchmarks, <strong>98.67%</strong> UNSW intrusion detectors, and cryptographic vaults.</p>
+<p class="spot-desc nt-only" style="display:none;">Published papers solving real safety challenges for self-driving cars, cyber defense, and medical vision.</p>
+<a class="spot-cta-btn" href="#publications">
+<i class="fas fa-microscope"></i> Explore Publications &amp; 3D Labs <i class="fas fa-arrow-down"></i>
+</a>
+</div>
+<div class="spot-right">
+<div class="spot-panel-title"><i class="fas fa-flask"></i> Featured Research Tracks</div>
+<div class="spot-metric-rows">
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>UNSW-NB15 Intrusion Detection (JISRC)</span><strong>98.67% Acc</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 98%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>Robust Federated Autonomous Driving (TAG)</span><strong>0.710 Bal-Acc</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 86%;"></div></div>
+</div>
+<div class="spot-metric-row">
+<div class="spot-metric-head"><span>MVTec AD Defect Benchmark (CLIP vs FPN)</span><strong>89.6% AUROC</strong></div>
+<div class="spot-bar-track"><div class="spot-bar-fill" style="--bar-w: 90%;"></div></div>
+</div>
+</div>
+<div class="spot-chip-row">
+<a class="spot-mini-link" href="case-studies/unsw-intrusion-detection/index.html">UNSW NIDS →</a>
+<a class="spot-mini-link" href="case-studies/robust-federated-perception/index.html">Federated TAG →</a>
+<a class="spot-mini-link" href="case-studies/mvtec-defect-benchmark/index.html">MVTec AD →</a>
+</div>
+</div>
+</article>
+</div>
+<div class="spotlight-progress-track">
+<div class="spotlight-progress-fill" id="spotProgressFill"></div>
+</div>
+<div aria-label="Achievement Spotlight Steps" class="spotlight-dock" role="tablist">
+<button class="spot-pill is-active" data-go="0" type="button"><span>01</span> PyPI · 54.3k</button>
+<button class="spot-pill" data-go="1" type="button"><span>02</span> LeetCode · 103</button>
+<button class="spot-pill" data-go="2" type="button"><span>03</span> Systems · 24+</button>
+<button class="spot-pill" data-go="3" type="button"><span>04</span> Kaggle · Expert</button>
+<button class="spot-pill" data-go="4" type="button"><span>05</span> Reviewer · 5+</button>
+<button class="spot-pill" data-go="5" type="button"><span>06</span> Papers · 6</button>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- Companies & International Clients (One-Line Ticker & Interactive Badges) -->
+<!-- Companies & International Clients (Interactive World Map + Ribbon + Network) -->
 <section class="section clients-marquee-section" id="clients">
 <div class="container">
 <div class="section-header reveal">
-<span class="clients-pill-label"><i class="fas fa-globe-americas"></i> Global Enterprise &amp; Startups</span>
+<span class="clients-pill-label tech-only"><i class="fas fa-globe-americas"></i> Global Delivery Footprint</span>
+<span class="clients-pill-label nt-only" style="display:none;"><i class="fas fa-globe-americas"></i> Worldwide Network</span>
 <h2 class="section-title">International Clients &amp; Companies</h2>
 <div class="line"></div>
 <p class="section-subtitle tech-only">
-                        Built production-grade AI backends, vector search engines, and enterprise automations for international organizations across the United States and Latin America.
-                    </p><p class="section-subtitle nt-only" style="display:none;">Trusted by founders and business owners around the world to build smart software that solves their hardest day-to-day problems.</p>
+Interactive global delivery network connecting engineering headquarters in Pakistan with production AI systems, ERP integrations, legal workflows, and FinTech platforms across the Americas, Europe, UK, and Australia.
+</p>
+<p class="section-subtitle nt-only" style="display:none;">
+Trusted by founders and growing businesses across America, Europe, the UK, Australia, and Latin America to build intelligent software that runs daily operations automatically.
+</p>
+</div>
+<!-- Sticky Scroll-Orbit Interactive 3D Globe + Editorial Atlas -->
+<div class="clients-sticky-track" id="clientsMapTrack">
+<div class="clients-sticky-pin">
+<div class="world-map-hud reveal" id="clientsMapHud">
+<div class="map-topbar">
+<div aria-label="Projection mode" class="map-proj-switch" role="group">
+<button class="map-proj-btn is-active" data-proj="globe" type="button"><i class="fas fa-globe"></i> 3D Earth</button>
+<button class="map-proj-btn" data-proj="atlas" type="button"><i class="fas fa-map"></i> Atlas 2D</button>
+</div>
+<div aria-label="Filter map regions" class="map-region-filters" role="group">
+<button class="map-filter-btn is-active" data-region="all" type="button">World</button>
+<button class="map-filter-btn" data-region="americas" type="button">Americas</button>
+<button class="map-filter-btn" data-region="emea" type="button">UK · EU · PK</button>
+<button class="map-filter-btn" data-region="apac" type="button">Australia</button>
+</div>
+<div class="map-topbar-right">
+<span class="map-step-badge" id="mapStepBadge">01 / 06</span>
+<a class="spotlight-skip-btn" href="#projects" title="Skip past globe tour to Case Studies">Skip <i class="fas fa-arrow-down"></i></a>
+</div>
+</div>
+<div class="map-workbench">
+<div class="map-stage" id="clientsMapStage">
+<canvas aria-label="Interactive Natural Earth 3D Globe and World Atlas showing international client companies" class="map-canvas" id="clientsMapCanvas"></canvas>
+<div class="map-controls-float">
+<button aria-label="Zoom in" class="map-ctrl-btn" id="mapZoomIn" title="Zoom in" type="button"><i class="fas fa-plus"></i></button>
+<button aria-label="Zoom out" class="map-ctrl-btn" id="mapZoomOut" title="Zoom out" type="button"><i class="fas fa-minus"></i></button>
+<button aria-label="Reset camera" class="map-ctrl-btn" id="mapResetCam" title="Reset view" type="button"><i class="fas fa-compress-arrows-alt"></i></button>
+</div>
+<div class="map-country-readout" id="mapCountryReadout">Drag to spin Earth 360° · Scroll to orbit</div>
+</div>
+<aside aria-live="polite" class="map-inspector" id="mapInspector">
+<div class="insp-editorial-head">
+<span class="insp-index-num" id="mapInspIndex">01</span>
+<div class="insp-index-meta">
+<span class="inspector-region-tag" id="mapInspRegion">ORIGIN HQ · SOUTH ASIA</span>
+<span class="inspector-coords" id="mapInspCoords">31.2°N · 71.5°E</span>
+</div>
+</div>
+<h3 class="inspector-title" id="mapInspTitle">Pakistan · Engineering Base</h3>
+<p class="inspector-desc" id="mapInspDesc">Primary R&amp;D command center architecting zero-trust security vaults, multi-agent systems, and global FinTech engines.</p>
+<div class="insp-client-ledger" id="mapInspFirms"></div>
+</aside>
+</div>
+<div class="map-progress-track"><div class="map-progress-fill" id="mapProgressFill"></div></div>
+<nav aria-label="Global Tour Regions" class="globe-timeline-rail" id="globeTimelineRail">
+<button class="timeline-stop is-active" data-hub="pakistan" type="button"><span>01</span> Pakistan HQ</button>
+<button class="timeline-stop" data-hub="europe" type="button"><span>02</span> UK &amp; Europe</button>
+<button class="timeline-stop" data-hub="usa-east" type="button"><span>03</span> US East</button>
+<button class="timeline-stop" data-hub="usa-west" type="button"><span>04</span> US West</button>
+<button class="timeline-stop" data-hub="venezuela" type="button"><span>05</span> Venezuela</button>
+<button class="timeline-stop" data-hub="australia" type="button"><span>06</span> Australia</button>
+</nav>
+</div>
+</div>
 </div>
 <!-- Continuous Infinite Sliding Companies Ribbon -->
 <div class="company-ribbon-wrapper reveal">
 <div class="company-ribbon-track">
 <!-- Set 1 -->
-<div class="company-brand-item" title="Ambica International · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Ambica International · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-building"></i></span>
 <span class="c-brand-name">Ambica International</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Savvy Programmers · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Savvy Programmers · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-laptop-code"></i></span>
 <span class="c-brand-name">Savvy Programmers</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="InstaMailAI · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="InstaMailAI · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-envelope-open-text"></i></span>
 <span class="c-brand-name">InstaMailAI</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Artilence · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-west" title="Artilence · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-layer-group"></i></span>
 <span class="c-brand-name">Artilence</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Transact Ultd · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Transact Ultd · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-credit-card"></i></span>
 <span class="c-brand-name">Transact Ultd</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="hddisenos · 🇻🇪 Venezuela">
+<div class="company-brand-item" data-hub="venezuela" title="hddisenos · 🇻🇪 Venezuela">
 <span class="c-brand-icon"><i class="fas fa-network-wired"></i></span>
 <span class="c-brand-name">hddisenos</span>
 <span class="c-brand-tag">🇻🇪 Venezuela</span>
 </div>
-<div class="company-brand-item" title="QPharma · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-west" title="QPharma · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-pills"></i></span>
 <span class="c-brand-name">QPharma</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="2456.ai · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-west" title="2456.ai · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-brain"></i></span>
 <span class="c-brand-name">2456.ai</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Seanz Law Firm · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Seanz Law Firm · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-balance-scale"></i></span>
 <span class="c-brand-name">Seanz Law Firm</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="LLHAM · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="LLHAM · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-file-contract"></i></span>
 <span class="c-brand-name">LLHAM</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="NVIT · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="NVIT · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-server"></i></span>
 <span class="c-brand-name">NVIT</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
 <!-- Duplicate Set for Continuous Seamless Infinite Loop -->
-<div class="company-brand-item" title="Ambica International · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Ambica International · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-building"></i></span>
 <span class="c-brand-name">Ambica International</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Savvy Programmers · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Savvy Programmers · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-laptop-code"></i></span>
 <span class="c-brand-name">Savvy Programmers</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="InstaMailAI · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="InstaMailAI · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-envelope-open-text"></i></span>
 <span class="c-brand-name">InstaMailAI</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Artilence · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-west" title="Artilence · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-layer-group"></i></span>
 <span class="c-brand-name">Artilence</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Transact Ultd · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Transact Ultd · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-credit-card"></i></span>
 <span class="c-brand-name">Transact Ultd</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="hddisenos · 🇻🇪 Venezuela">
+<div class="company-brand-item" data-hub="venezuela" title="hddisenos · 🇻🇪 Venezuela">
 <span class="c-brand-icon"><i class="fas fa-network-wired"></i></span>
 <span class="c-brand-name">hddisenos</span>
 <span class="c-brand-tag">🇻🇪 Venezuela</span>
 </div>
-<div class="company-brand-item" title="QPharma · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-west" title="QPharma · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-pills"></i></span>
 <span class="c-brand-name">QPharma</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="2456.ai · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-west" title="2456.ai · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-brain"></i></span>
 <span class="c-brand-name">2456.ai</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="Seanz Law Firm · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="Seanz Law Firm · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-balance-scale"></i></span>
 <span class="c-brand-name">Seanz Law Firm</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="LLHAM · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="LLHAM · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-file-contract"></i></span>
 <span class="c-brand-name">LLHAM</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
-<div class="company-brand-item" title="NVIT · 🇺🇸 USA">
+<div class="company-brand-item" data-hub="usa-east" title="NVIT · 🇺🇸 USA">
 <span class="c-brand-icon"><i class="fas fa-server"></i></span>
 <span class="c-brand-name">NVIT</span>
 <span class="c-brand-tag">🇺🇸 USA</span>
 </div>
 </div>
 </div>
-<!-- Interactive Brand Badges Line (Hoverable Grid Row) -->
+<!-- Interactive Brand Badges Line (Synced with Map Hubs) -->
 <div class="company-badges-line reveal">
-<a class="company-brand-pill" href="https://www.volvexer.com/" style="text-decoration: none; border-color: rgba(255, 186, 73, 0.4); background: rgba(255, 186, 73, 0.08);" target="_blank">
-<i class="fas fa-calculator c-icon" style="color: var(--accent);"></i>
-<span class="c-name" style="color: var(--accent);">Volvexer</span>
+<a class="company-brand-pill is-flagship" data-hub="europe" data-region="emea" href="https://www.volvexer.com/" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-calculator c-icon"></i>
+<span class="c-name">Volvexer</span>
 <span class="c-flag">🌐 Global Platform</span>
 </a>
-<div class="company-brand-pill">
+<button class="company-brand-pill" data-hub="usa-east" data-region="americas" type="button">
 <i class="fas fa-building c-icon"></i>
 <span class="c-name">Ambica International</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-east" data-region="americas" type="button">
 <i class="fas fa-laptop-code c-icon"></i>
 <span class="c-name">Savvy Programmers</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-east" data-region="americas" type="button">
 <i class="fas fa-envelope-open-text c-icon"></i>
 <span class="c-name">InstaMailAI</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-west" data-region="americas" type="button">
 <i class="fas fa-layer-group c-icon"></i>
 <span class="c-name">Artilence</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-east" data-region="americas" type="button">
 <i class="fas fa-credit-card c-icon"></i>
 <span class="c-name">Transact Ultd</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="venezuela" data-region="americas" type="button">
 <i class="fas fa-network-wired c-icon"></i>
 <span class="c-name">hddisenos</span>
 <span class="c-flag">🇻🇪 Venezuela</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-west" data-region="americas" type="button">
 <i class="fas fa-pills c-icon"></i>
 <span class="c-name">QPharma</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-west" data-region="americas" type="button">
 <i class="fas fa-brain c-icon"></i>
 <span class="c-name">2456.ai</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-east" data-region="americas" type="button">
 <i class="fas fa-balance-scale c-icon"></i>
 <span class="c-name">Seanz Law Firm</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-east" data-region="americas" type="button">
 <i class="fas fa-file-contract c-icon"></i>
 <span class="c-name">LLHAM</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
-<div class="company-brand-pill">
+</button>
+<button class="company-brand-pill" data-hub="usa-east" data-region="americas" type="button">
 <i class="fas fa-server c-icon"></i>
 <span class="c-name">NVIT</span>
 <span class="c-flag">🇺🇸 USA</span>
-</div>
+</button>
 </div>
 </div>
 </section>
@@ -554,7 +740,7 @@ These are my largest, most ambitious projects — explained in full detail so an
 <span>Healthcare Enterprise · Logistics &amp; ERP Backbone · Dovetail</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/ambica-dovetail/images/01-morning-brief-dashboard.jpg" alt="ambica-dovetail" loading="lazy">
+<img src="case-studies/ambica-dovetail/images/banner-3d-concept.jpg" alt="ambica-dovetail" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 14 Min Deep Dive</span>
 </div>
@@ -621,7 +807,7 @@ A major healthcare company was running on slow paper clipboards where even tiny 
 <span>Flagship Super-Platform · Social · Work · Memory · Arcade</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/ranbval-social/images/01-ranbval-realtime-chat.jpg" alt="ranbval-social" loading="lazy">
+<img src="case-studies/ranbval-social/images/banner-3d-concept.jpg" alt="ranbval-social" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 12 Min Deep Dive</span>
 </div>
@@ -680,7 +866,7 @@ An all-in-one ecosystem uniting Google-caliber scale, Microsoft-level productivi
 <span>Client Intelligence · Semantic Memory &amp; Single Context</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/ranbval-conversations/images/01-conversations-omnichannel-inbox.jpg" alt="ranbval-conversations" loading="lazy">
+<img src="case-studies/ranbval-conversations/images/banner-3d-concept.jpg" alt="ranbval-conversations" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 9 Min Deep Dive</span>
 </div>
@@ -739,7 +925,7 @@ Unifying fractured client conversations across LinkedIn, Upwork, Fiverr, Faceboo
 <span>Platform Backbone · Silicon Valley Grade IDP</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/ranbval-core/images/01-core-security-architecture.jpg" alt="ranbval-core" loading="lazy">
+<img src="case-studies/ranbval-core/images/banner-3d-concept.jpg" alt="ranbval-core" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -799,7 +985,7 @@ How we solved microservice sprawl, fragmented security logic, and contract regre
 <span>Autonomous Voice AI · Twilio Elastic SIP &amp; IRIS CRM</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/transact-ultd/images/01-transact-workflows-architecture.png" alt="transact-ultd" loading="lazy">
+<img src="case-studies/transact-ultd/images/banner-3d-concept.jpg" alt="transact-ultd" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -858,7 +1044,7 @@ Eliminated 4-hour sales lag and manual spreadsheet calculations with an autonomo
 <span>Autonomous FinTech · Buildium &amp; QuickBooks Dual-Ledger Sync</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/terry-accounting/images/01-terry-accounting-orchestrator.jpg" alt="terry-accounting" loading="lazy">
+<img src="case-studies/terry-accounting/images/banner-3d-concept.jpg" alt="terry-accounting" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 9 Min Deep Dive</span>
 </div>
@@ -917,7 +1103,7 @@ Engineered an autonomous multi-stage financial pipeline eliminating manual invoi
 <span>Multi-Modal AI · Digital Twin Avatar Intelligence</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/qira-ai/images/00-qira-original-flowchart.png" alt="qira-ai" loading="lazy">
+<img src="case-studies/qira-ai/images/banner-3d-concept.jpg" alt="qira-ai" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 10 Min Deep Dive</span>
 </div>
@@ -976,7 +1162,7 @@ High-performance backend ecosystem engineered for high-fidelity photo analysis, 
 <span>Healthcare Automation · Clinical CRM &amp; Marketing Bridge</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/petroski-physio/images/02-monday-filmable-athletes-board.jpg" alt="petroski-physio" loading="lazy">
+<img src="case-studies/petroski-physio/images/banner-3d-concept.jpg" alt="petroski-physio" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1035,7 +1221,7 @@ Engineered a streamlined "Filmable Athletes" architecture bridging Clinical CRM 
 <span>Conversational AI · Booking API Orchestration</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/ballyhass-booking/images/01-voiceflow-conversational-canvas.jpg" alt="ballyhass-booking" loading="lazy">
+<img src="case-studies/ballyhass-booking/images/banner-3d-concept.jpg" alt="ballyhass-booking" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1094,7 +1280,7 @@ Engineered a production-ready conversational booking assistant integrating Voice
 <span>Enterprise AI Sales · Gemini 2.5 Pro Explicit Caching</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/prospect-intelligence/images/01-production-4case-routing-workflow.jpg" alt="prospect-intelligence" loading="lazy">
+<img src="case-studies/prospect-intelligence/images/banner-3d-concept.jpg" alt="prospect-intelligence" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 9 Min Deep Dive</span>
 </div>
@@ -1153,7 +1339,7 @@ Designed and shipped an automated client intelligence backend giving sales reps 
 <span>Enterprise Cloud Automation · 57-Pipeline Fleet</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/hddisenos-automation/images/02-henry-workflows-fleet.jpg" alt="hddisenos-automation" loading="lazy">
+<img src="case-studies/hddisenos-automation/images/banner-3d-concept.jpg" alt="hddisenos-automation" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1213,7 +1399,7 @@ Architected, deployed, and scaled a self-hosted cloud automation engine for hddi
 <span>Voice AI · Cal.com Scheduling · Recall.ai Bot</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/django-voice-agent/images/00-master-voice-orchestration-architecture.jpg" alt="django-voice-agent" loading="lazy">
+<img src="case-studies/django-voice-agent/images/banner-3d-concept.jpg" alt="django-voice-agent" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1273,7 +1459,7 @@ Engineered an end-to-end voice agent ecosystem combining Django 5.x, Retell AI, 
 <span>Hollywood Production Intelligence · Google Cloud</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/coreimmersive-film/images/02-interactive-director-producer-dashboard.jpg" alt="coreimmersive-film" loading="lazy">
+<img src="case-studies/coreimmersive-film/images/banner-3d-concept.jpg" alt="coreimmersive-film" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1332,7 +1518,7 @@ Engineered an end-to-end production management platform for CoreImmersive on Dja
 <span>Autonomous AI Tool Discovery · Hybrid Architecture</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/2456-ai-platform/images/05-2456-live-platform-interface.jpg" alt="2456-ai-platform" loading="lazy">
+<img src="case-studies/2456-ai-platform/images/banner-3d-concept.jpg" alt="2456-ai-platform" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1391,7 +1577,7 @@ Architected a high-concurrency hybrid backend system for 2456.ai combining Djang
 <span>Enterprise Pharma Data Lake · AWS Cloud</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/qpharma-data-platform/images/00-qpharma-master-data-architecture.jpg" alt="qpharma-data-platform" loading="lazy">
+<img src="case-studies/qpharma-data-platform/images/banner-3d-concept.jpg" alt="qpharma-data-platform" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1450,7 +1636,7 @@ Architected scalable cloud-native data engineering and analytics infrastructure 
 <span>LegalTech AI · Multilingual Intake</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/seanz-law-firm/images/00-seanz-master-intelligence-architecture.jpg" alt="seanz-law-firm" loading="lazy">
+<img src="case-studies/seanz-law-firm/images/banner-3d-concept.jpg" alt="seanz-law-firm" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1509,7 +1695,7 @@ Engineered an autonomous multilingual (English/Spanish) client intake assistant 
 <span>GenAI Ops · Multi-Cloud Orchestration</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/jericho-ai-multicloud/images/00-jericho-master-multicloud-orchestrator.jpg" alt="jericho-ai-multicloud" loading="lazy">
+<img src="case-studies/jericho-ai-multicloud/images/banner-3d-concept.jpg" alt="jericho-ai-multicloud" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1568,7 +1754,7 @@ Architected an enterprise GenAI Ops and multi-cloud orchestration platform for J
 <span>Vector Database · RAG Architecture</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/instamail-ai/images/00-instamail-master-vector-search-rag.jpg" alt="instamail-ai" loading="lazy">
+<img src="case-studies/instamail-ai/images/banner-3d-concept.jpg" alt="instamail-ai" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1627,7 +1813,7 @@ Engineered enterprise vector search and intelligent RAG pipelines for InstaMailA
 <span>Computer Vision Research · MVTec AD Benchmark</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/mvtec-defect-benchmark/images/fig05-mvtec-all-15-categories-grand-tour.jpg" alt="mvtec-defect-benchmark" loading="lazy">
+<img src="case-studies/mvtec-defect-benchmark/images/banner-3d-concept.jpg" alt="mvtec-defect-benchmark" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 9 Min Deep Dive</span>
 </div>
@@ -1667,9 +1853,22 @@ Empirical computer vision research and negative-result benchmark on industrial s
 <span class="case-tag"><i class="fas fa-arrows-rotate"></i> Autoencoder (MSE+SSIM)</span>
 <span class="case-tag"><i class="fas fa-microchip"></i> PyTorch 2.11</span>
 </div>
+<div class="research-card-plates">
+<div class="research-plate-thumb" title="Click to zoom 3D Cross-Paradigm Surface">
+<img alt="MVTec AD 3D/4D/5D Paradigm Surface" class="lightbox-trigger" data-caption="MVTec AD 5D Benchmark: Cross-Paradigm Anomaly Surface &amp; Supervised Empty-Mask Collapse (E1 -> E10)" loading="lazy" src="case-studies/mvtec-defect-benchmark/images/fig28-3d4d5d-paradigm-manifold.jpg"/>
+<span class="research-plate-tag">3D/4D/5D Surface</span>
+</div>
+<div class="research-plate-thumb" title="Click to zoom 5D 15-Category Dataset Topology">
+<img alt="MVTec AD 15-Category 5D Topology" class="lightbox-trigger" data-caption="MVTec AD 5D Topology: All 15 Industrial Categories (5,354 Images &amp; 73 Defect Types)" loading="lazy" src="case-studies/mvtec-defect-benchmark/images/fig29-3d4d5d-mvtec-15cat-topology.jpg"/>
+<span class="research-plate-tag">5D 15-Cat Cloud</span>
+</div>
+</div>
 <div class="case-actions">
 <a class="btn btn-primary" href="case-studies/mvtec-defect-benchmark/index.html">
 <i class="fas fa-book-open"></i> Read Computer Vision Research Study
+</a>
+<a class="btn btn-secondary" href="case-studies/mvtec-defect-benchmark/index.html#lab-3d4d5d">
+<i class="fas fa-cubes"></i> 3D / 4D / 5D Lab
 </a>
 <a class="btn btn-secondary" href="case-studies/mvtec-defect-benchmark/index.html#master-architecture">
 <i class="fas fa-sitemap"></i> View Research Posters
@@ -1686,7 +1885,7 @@ Empirical computer vision research and negative-result benchmark on industrial s
 <span>Adversarial Federated Learning · Safety-Critical Perception</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/robust-federated-perception/images/00-trust-gated-aggregation-master-architecture.jpg" alt="robust-federated-perception" loading="lazy">
+<img src="case-studies/robust-federated-perception/images/banner-3d-concept.jpg" alt="robust-federated-perception" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 9 Min Deep Dive</span>
 </div>
@@ -1726,9 +1925,22 @@ Empirical research study and Byzantine-robust aggregation framework on BDD100K a
 <span class="case-tag"><i class="fas fa-eye"></i> ResNet-18 Backbone</span>
 <span class="case-tag"><i class="fas fa-microchip"></i> PyTorch 2.11</span>
 </div>
+<div class="research-card-plates">
+<div class="research-plate-thumb" title="Click to zoom 4D Byzantine Defense Surface">
+<img alt="Robust Federated 4D Byzantine Defense Surface" class="lightbox-trigger" data-caption="Robust Federated Perception: TAG Plateau vs Krum/Multi-Krum Attack Collapse up to 45% Byzantine Compromise" loading="lazy" src="case-studies/robust-federated-perception/images/fig10-3d4d5d-byzantine-surface.jpg"/>
+<span class="research-plate-tag">4D Attack Surface</span>
+</div>
+<div class="research-plate-thumb" title="Click to zoom 5D Pedestrian Safety Corridor">
+<img alt="Federated 5D Pedestrian Safety Corridor" class="lightbox-trigger" data-caption="BDD100K 5D Safety Corridor: TAG Constrains Pedestrian Miss Rate to 0.012 Band Across 20 Clients" loading="lazy" src="case-studies/robust-federated-perception/images/fig11-3d4d5d-pedestrian-safety-5d.jpg"/>
+<span class="research-plate-tag">5D Safety Band</span>
+</div>
+</div>
 <div class="case-actions">
 <a class="btn btn-primary" href="case-studies/robust-federated-perception/index.html">
 <i class="fas fa-book-open"></i> Read Federated Learning Case Study
+</a>
+<a class="btn btn-secondary" href="case-studies/robust-federated-perception/index.html#lab-3d4d5d">
+<i class="fas fa-cubes"></i> 3D / 4D / 5D Lab
 </a>
 <a class="btn btn-secondary" href="case-studies/robust-federated-perception/index.html#master-architecture">
 <i class="fas fa-sitemap"></i> View Master Architecture
@@ -1745,7 +1957,7 @@ Empirical research study and Byzantine-robust aggregation framework on BDD100K a
 <span>Cybersecurity · Network Intrusion Detection (NIDS)</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/unsw-intrusion-detection/images/00-nids-master-anova-pipeline.jpg" alt="unsw-intrusion-detection" loading="lazy">
+<img src="case-studies/unsw-intrusion-detection/images/banner-3d-concept.jpg" alt="unsw-intrusion-detection" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -1785,9 +1997,22 @@ Empirical machine learning and cybersecurity research developing an accurate, co
 <span class="case-tag"><i class="fas fa-shield-halved"></i> Two-Stage NIDS</span>
 <span class="case-tag"><i class="fab fa-github"></i> GitHub Open Source</span>
 </div>
+<div class="research-card-plates">
+<div class="research-plate-thumb" title="Click to zoom 5D ANOVA Classifier Surface">
+<img alt="UNSW-NB15 3D/4D/5D Classifier Surface" class="lightbox-trigger" data-caption="UNSW-NB15 5D Optimization Surface: 98.67% Binary GNB &amp; 78.13% Multi-Class XGBoost via 15 ANOVA Features" loading="lazy" src="case-studies/unsw-intrusion-detection/images/fig10-3d4d5d-nids-classifier-surface.jpg"/>
+<span class="research-plate-tag">5D ANOVA Surface</span>
+</div>
+<div class="research-plate-thumb" title="Click to zoom 5D Long-Tail Attack Manifold">
+<img alt="UNSW-NB15 5D Attack Imbalance Manifold" class="lightbox-trigger" data-caption="UNSW-NB15 5D Long-Tail Threat Spectrum Across 82,332 Flows (840:1 Worms vs Normal Imbalance)" loading="lazy" src="case-studies/unsw-intrusion-detection/images/fig11-3d4d5d-unsw-attack-manifold.jpg"/>
+<span class="research-plate-tag">5D Attack Tail</span>
+</div>
+</div>
 <div class="case-actions">
 <a class="btn btn-primary" href="case-studies/unsw-intrusion-detection/index.html">
 <i class="fas fa-book-open"></i> Read Intrusion Detection Case Study
+</a>
+<a class="btn btn-secondary" href="case-studies/unsw-intrusion-detection/index.html#lab-3d4d5d">
+<i class="fas fa-cubes"></i> 3D / 4D / 5D Lab
 </a>
 <a class="btn btn-secondary" href="case-studies/unsw-intrusion-detection/index.html#master-architecture">
 <i class="fas fa-sitemap"></i> View Master Architecture
@@ -1809,7 +2034,7 @@ Empirical machine learning and cybersecurity research developing an accurate, co
 <span>Field Robotics · Autonomous SLAM &amp; Odometry · Clearpath Husky A200</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/husky-slam-navigation/images/02-husky-gazebo-simulation-world.jpg" alt="husky-slam-navigation" loading="lazy">
+<img src="case-studies/husky-slam-navigation/images/banner-3d-concept.jpg" alt="husky-slam-navigation" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 10 Min Deep Dive</span>
 </div>
@@ -1865,9 +2090,22 @@ I built a smart navigation brain for a heavy-duty 4x4 outdoor robot (Clearpath H
 <span class="case-tag"><i class="fas fa-cubes"></i> Gazebo 11</span>
 <span class="case-tag"><i class="fas fa-chart-line"></i> RViz Coordinate Tree</span>
 </div>
+<div class="research-card-plates">
+<div class="research-plate-thumb" title="Click to zoom 3D SLAM Costmap Terrain">
+<img alt="Husky A200 3D SLAM Costmap &amp; Dijkstra Path" class="lightbox-trigger" data-caption="Clearpath Husky A200: 3D Dual-Layer Inflation Costmap Terrain &amp; 4D Dijkstra Path Replay" loading="lazy" src="case-studies/husky-slam-navigation/images/06-husky-3d4d5d-costmap-trajectory.jpg"/>
+<span class="research-plate-tag">3D/4D Costmap</span>
+</div>
+<div class="research-plate-thumb" title="Click to zoom 5D Skid-Steer Drift Manifold">
+<img alt="Husky A200 5D Odometry Calibration" class="lightbox-trigger" data-caption="Husky A200 5D Odometry Calibration: Suppressing >35° Skid-Steer Drift to <1.2% via 1.07025m Effective Track" loading="lazy" src="case-studies/husky-slam-navigation/images/07-husky-3d4d5d-odometry-calibration-manifold.jpg"/>
+<span class="research-plate-tag">5D Drift Control</span>
+</div>
+</div>
 <div class="case-actions">
 <a class="btn btn-primary" href="case-studies/husky-slam-navigation/index.html">
 <i class="fas fa-book-open"></i> Read Husky UGV Case Study
+</a>
+<a class="btn btn-secondary" href="case-studies/husky-slam-navigation/index.html#lab-3d4d5d">
+<i class="fas fa-cubes"></i> 3D / 4D / 5D Lab
 </a>
 <a class="btn btn-secondary" href="case-studies/husky-slam-navigation/index.html#architecture">
 <i class="fas fa-sitemap"></i> View ROS Graph
@@ -1884,7 +2122,7 @@ I built a smart navigation brain for a heavy-duty 4x4 outdoor robot (Clearpath H
 <span>Aerial Robotics &amp; Assistive Systems · 6-DOF Flight Control · Hector UAV</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/hector-quadrotor-uav/images/04-hector-quadrotor-gazebo-flight-arena.jpg" alt="hector-quadrotor-uav" loading="lazy">
+<img src="case-studies/hector-quadrotor-uav/images/banner-3d-concept.jpg" alt="hector-quadrotor-uav" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 9 Min Deep Dive</span>
 </div>
@@ -1939,9 +2177,22 @@ I built autonomous self-controlling robotics systems for both the air and ground
 <span class="case-tag"><i class="fas fa-wind"></i> 6-DOF Aerodynamics</span>
 <span class="case-tag"><i class="fas fa-door-open"></i> Doorway Clearance</span>
 </div>
+<div class="research-card-plates">
+<div class="research-plate-thumb" title="Click to zoom 5D 6-DOF Quadrotor Trajectory">
+<img alt="Hector Quadrotor 5D Flight Trajectory" class="lightbox-trigger" data-caption="Hector Quadrotor 5D Telemetry: 100 Hz Cascade PID Waypoint Flight &amp; <0.05m Sonar/Baro EKF Altitude Lock" loading="lazy" src="case-studies/hector-quadrotor-uav/images/07-hector-3d4d5d-flight-trajectory.jpg"/>
+<span class="research-plate-tag">5D 6-DOF Flight</span>
+</div>
+<div class="research-plate-thumb" title="Click to zoom 3D Wheelchair Doorway Corridor">
+<img alt="Smart Wheelchair 3D Doorway Clearance" class="lightbox-trigger" data-caption="Assistive Smart Wheelchair: 3D Hospital Corridor Potential Field &amp; 10cm Doorway Clearance" loading="lazy" src="case-studies/hector-quadrotor-uav/images/08-wheelchair-3d4d5d-corridor-clearance.jpg"/>
+<span class="research-plate-tag">3D Corridor Pass</span>
+</div>
+</div>
 <div class="case-actions">
 <a class="btn btn-primary" href="case-studies/hector-quadrotor-uav/index.html">
 <i class="fas fa-book-open"></i> Read Quadrotor &amp; Wheelchair Study
+</a>
+<a class="btn btn-secondary" href="case-studies/hector-quadrotor-uav/index.html#lab-3d4d5d">
+<i class="fas fa-cubes"></i> 3D / 4D / 5D Lab
 </a>
 <a class="btn btn-secondary" href="case-studies/hector-quadrotor-uav/index.html#flight-architecture">
 <i class="fas fa-sitemap"></i> View Flight Control Graph
@@ -1957,7 +2208,7 @@ I built autonomous self-controlling robotics systems for both the air and ground
 <span>Generative Video &amp; LLMs · Autonomous Audio-to-Video Reel Pipeline</span>
 </div>
 <div class="case-card-thumb">
-<img src="case-studies/universal-ai-reel-generator/images/01-ai-editorial-hero-banner.jpg" alt="universal-ai-reel-generator" loading="lazy">
+<img src="case-studies/universal-ai-reel-generator/images/banner-3d-concept.jpg" alt="universal-ai-reel-generator" loading="lazy">
 </div>
 <span class="case-read-time"><i class="far fa-clock"></i> 8 Min Deep Dive</span>
 </div>
@@ -2117,11 +2368,14 @@ I didn't just work for other people — I also built my own products from scratc
 <span><i class="fas fa-shield-alt"></i> Zero Credential Leakage / Application Continuity</span>
 </div>
 <div class="prod-packages-strip">
-<a class="pkg-chip pkg-python" href="https://pypi.org/project/ranbval-sdk/" target="_blank" title="Official Python SDK on PyPI">
-<i class="fab fa-python"></i> PyPI: <strong>ranbval-sdk (v4.4.0)</strong> <span class="pkg-dl-tag">7.6K+ DLs</span>
+<a class="pkg-chip pkg-python" href="https://pypi.org/project/ranbval-sdk/" rel="noopener noreferrer" target="_blank" title="Official Python SDK on PyPI">
+<i class="fab fa-python"></i> PyPI: <strong>ranbval-sdk (v4.4.0)</strong> <span class="pkg-dl-tag">31.5K+ DLs</span>
 </a>
-<a class="pkg-chip pkg-npm" href="https://www.npmjs.com/package/ranbval-sdk" target="_blank" title="Official Node.js SDK on npm">
-<i class="fab fa-npm"></i> npm: <strong>ranbval-sdk (v0.15.0)</strong> <span class="pkg-dl-tag">1.8K+ DLs</span>
+<a class="pkg-chip pkg-npm" href="https://www.npmjs.com/package/ranbval-sdk" rel="noopener noreferrer" target="_blank" title="Official Node.js SDK on npm">
+<i class="fab fa-npm"></i> npm: <strong>ranbval-sdk (v0.15.0)</strong> <span class="pkg-dl-tag">2.0K+ DLs</span>
+</a>
+<a class="pkg-chip pkg-pepy" href="https://pepy.tech/projects/ranbval-sdk?timeRange=threeMonths&amp;category=version&amp;includeCIDownloads=true&amp;granularity=weekly&amp;viewType=line&amp;versions=Total%2C4.*%2C3.*" rel="noopener noreferrer" target="_blank" title="View Verified Live Weekly &amp; Version Download Chart on Pepy.tech">
+<i class="fas fa-chart-line"></i> Pepy.tech Stats: <strong>v4.* &amp; v3.*</strong> <span class="pkg-dl-tag">33.5K+ Combined</span>
 </a>
 </div>
 <div class="prod-card-footer">
@@ -2937,7 +3191,7 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <span class="research-status status-published"><i class="fas fa-check-circle"></i> Published PyPI Package &amp; Paper</span>
 </div>
 <h3 class="tech-only">Fuzzy Rough Nearest Neighbours Approaches for Emotion Detection in Tweets</h3><h3 class="nt-only" style="display:none;">Detecting Human Emotion from Social Media Messages</h3>
-<p class="research-desc tech-only">Formulating granular computing and fuzzy rough set nearest neighbor (FRNN) classification frameworks to resolve boundary uncertainty and semantic ambiguity in short social media text. Shipped as the official open-source PyPI package <strong>emotion-analysis (v0.1.6)</strong> with <strong>2,360+ downloads</strong>, integrating BERT &amp; RoBERTa contextual transformer embeddings with Pearson Correlation Coefficient (PCC) benchmarking on SemEval affective datasets.</p><p class="nt-only" style="display:none;">Built an AI model that accurately detects whether people on social media are expressing happiness, anxiety, or frustration.</p>
+<p class="research-desc tech-only">Formulating granular computing and fuzzy rough set nearest neighbor (FRNN) classification frameworks to resolve boundary uncertainty and semantic ambiguity in short social media text. Shipped as the official open-source PyPI package <strong>emotion-analysis (v0.1.6)</strong> with <strong>8,100+ downloads</strong>, integrating BERT &amp; RoBERTa contextual transformer embeddings with Pearson Correlation Coefficient (PCC) benchmarking on SemEval affective datasets.</p><p class="nt-only" style="display:none;">Built an AI model that accurately detects whether people on social media are expressing happiness, anxiety, or frustration.</p>
 <div class="research-figures-section">
 <span class="figures-label"><i class="fas fa-cloud"></i> Corpus Statistics &amp; Emotion Lexicon Visualizations (Click to Zoom):</span>
 <div class="research-figures-grid">
@@ -2960,17 +3214,20 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 </div>
 </div>
 <div class="research-tags">
-<span>PyPI: emotion-analysis (2,360+ Downloads)</span>
+<span>PyPI: emotion-analysis (8,100+ Downloads)</span>
 <span>BERT &amp; RoBERTa Transformers</span>
 <span>Fuzzy Rough Sets (FRNN)</span>
 <span>Affective NLP Computing</span>
 <span>SemEval Benchmark</span>
 </div>
 <div class="research-actions">
-<a class="btn btn-primary btn-sm" href="https://pypi.org/project/emotion-analysis/" target="_blank">
+<a class="btn btn-primary btn-sm" href="https://pypi.org/project/emotion-analysis/" rel="noopener noreferrer" target="_blank">
 <i class="fab fa-python"></i> PyPI: emotion-analysis
                             </a>
-<a class="btn btn-secondary btn-sm" href="https://github.com/ahsantariq7/emotion_analysis" target="_blank">
+<a class="btn btn-secondary btn-sm" href="https://pepy.tech/projects/emotion-analysis" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-chart-line"></i> Pepy Stats (8.1k)
+                            </a>
+<a class="btn btn-secondary btn-sm" href="https://github.com/ahsantariq7/emotion_analysis" rel="noopener noreferrer" target="_blank">
 <i class="fab fa-github"></i> GitHub: emotion_analysis
                             </a>
 </div>
@@ -2982,7 +3239,7 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <span class="research-status status-published"><i class="fas fa-check-circle"></i> Published Package &amp; Paper</span>
 </div>
 <h3 class="tech-only">ISGC — A Python Package For Summarizing University Student Examination Performance</h3><h3 class="nt-only" style="display:none;">Automated University Student Exam Analysis</h3>
-<p class="research-desc tech-only">Published research paper &amp; open-source Python framework (<strong>isgc</strong>) on PyPI and Zenodo (DOI: 10.5281/zenodo.12688032) with <strong>1,725+ downloads</strong>. Designed an accurate numerical computing pipeline to calculate Semester GPA (SGPA) and Cumulative GPA (CGPA) according to official academic grading scales. Implements custom precision rounding functions, tabular transcript synthesis with <code>tabulate</code>, semester-wise SGPA progression trendline visualization, and remark distribution analytics across multi-tier grading criteria.</p><p class="nt-only" style="display:none;">Created an open software tool that automatically grades, analyzes, and visualizes exam results so professors can see where students need help.</p>
+<p class="research-desc tech-only">Published research paper &amp; open-source Python framework (<strong>isgc</strong>) on PyPI and Zenodo (DOI: 10.5281/zenodo.12688032) with <strong>12,700+ downloads</strong>. Designed an accurate numerical computing pipeline to calculate Semester GPA (SGPA) and Cumulative GPA (CGPA) according to official academic grading scales. Implements custom precision rounding functions, tabular transcript synthesis with <code>tabulate</code>, semester-wise SGPA progression trendline visualization, and remark distribution analytics across multi-tier grading criteria.</p><p class="nt-only" style="display:none;">Created an open software tool that automatically grades, analyzes, and visualizes exam results so professors can see where students need help.</p>
 <div class="research-figures-section">
 <span class="figures-label"><i class="fas fa-chart-line"></i> Academic Analytics &amp; Empirical Transcript Validation (Click to Zoom):</span>
 <div class="research-figures-grid">
@@ -3006,19 +3263,22 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 </div>
 <div class="research-tags">
 <span>Ahsan Tariq (Corresponding Author*)</span>
-<span>PyPI: isgc (1,725+ Downloads)</span>
+<span>PyPI: isgc (12,700+ Downloads)</span>
 <span>Zenodo DOI: 10.5281/zenodo.12688032</span>
 <span>Matplotlib &amp; Seaborn Analytics</span>
 <span>Academic Computing</span>
 </div>
 <div class="research-actions">
-<a class="btn btn-primary btn-sm" href="https://www.researchgate.net/publication/382074586_A_Python_Package_For_Summarizing_University_Student_Examination_Performance" target="_blank">
+<a class="btn btn-primary btn-sm" href="https://www.researchgate.net/publication/382074586_A_Python_Package_For_Summarizing_University_Student_Examination_Performance" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-external-link-alt"></i> View on ResearchGate
                             </a>
-<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/isgc/" target="_blank">
+<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/isgc/" rel="noopener noreferrer" target="_blank">
 <i class="fab fa-python"></i> PyPI: isgc
                             </a>
-<a class="btn btn-secondary btn-sm" href="https://github.com/ahsantariq7/isgc" target="_blank">
+<a class="btn btn-secondary btn-sm" href="https://pepy.tech/projects/isgc" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-chart-line"></i> Pepy Stats (12.7k)
+                            </a>
+<a class="btn btn-secondary btn-sm" href="https://github.com/ahsantariq7/isgc" rel="noopener noreferrer" target="_blank">
 <i class="fab fa-github"></i> GitHub: ahsantariq7/isgc
                             </a>
 </div>
@@ -3259,7 +3519,7 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <span class="pub-pill pill-accent"><i class="fas fa-id-card-alt"></i> Submission ID: #449</span>
 <span class="pub-pill pill-accent"><i class="fab fa-python"></i> PyPI: ranbval-sdk (v4.4.0)</span>
 <span class="pub-pill pill-accent"><i class="fab fa-npm"></i> npm: ranbval-sdk (v0.15.0)</span>
-<span class="pub-pill pill-production"><i class="fas fa-download"></i> 9,500+ Downloads</span>
+<span class="pub-pill pill-production"><i class="fas fa-download"></i> 33,500+ Downloads (31.5K PyPI + 2.0K npm)</span>
 <span class="pub-pill"><i class="fas fa-lock"></i> Encrypted Infra</span>
 </div>
 </div>
@@ -3267,10 +3527,13 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <a class="btn btn-primary btn-sm" href="#products">
 <i class="fas fa-cube"></i> View in Products
                             </a>
-<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/ranbval-sdk/" style="margin-top: 0.3rem;" target="_blank">
+<a class="btn btn-secondary btn-sm" href="https://pepy.tech/projects/ranbval-sdk?timeRange=threeMonths&amp;category=version&amp;includeCIDownloads=true&amp;granularity=weekly&amp;viewType=line&amp;versions=Total%2C4.*%2C3.*" rel="noopener noreferrer" style="margin-top: 0.3rem;" target="_blank">
+<i class="fas fa-chart-line"></i> Pepy Stats (31.5k)
+                            </a>
+<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/ranbval-sdk/" rel="noopener noreferrer" style="margin-top: 0.3rem;" target="_blank">
 <i class="fab fa-python"></i> PyPI: ranbval-sdk
                             </a>
-<a class="btn btn-secondary btn-sm" href="https://www.npmjs.com/package/ranbval-sdk" style="margin-top: 0.3rem;" target="_blank">
+<a class="btn btn-secondary btn-sm" href="https://www.npmjs.com/package/ranbval-sdk" rel="noopener noreferrer" style="margin-top: 0.3rem;" target="_blank">
 <i class="fab fa-npm"></i> npm: ranbval-sdk
                             </a>
 </div>
@@ -3290,7 +3553,7 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <div class="pub-card-pills">
 <span class="pub-pill pill-primary"><i class="fas fa-check-double"></i> Published Package &amp; Paper</span>
 <span class="pub-pill pill-accent"><i class="fab fa-python"></i> PyPI: isgc (v1.0.2)</span>
-<span class="pub-pill pill-production"><i class="fas fa-download"></i> 1,725+ Downloads</span>
+<span class="pub-pill pill-production"><i class="fas fa-download"></i> 12,700+ Downloads</span>
 <span class="pub-pill"><i class="fab fa-github"></i> GitHub: ahsantariq7/isgc</span>
 <span class="pub-pill pill-jisrc"><i class="fas fa-fingerprint"></i> DOI: 10.5281/zenodo.12688032</span>
 <span class="pub-pill"><i class="fas fa-bookmark"></i> ResearchGate</span>
@@ -3304,7 +3567,10 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <button class="pub-cert-btn" onclick="document.querySelector('#publications [src*=\'Fig_10_Student1_SGPA_Progression_Plot.png\']').click()">
 <i class="fas fa-chart-line"></i> View Analytics
                             </button>
-<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/isgc/" style="margin-top: 0.25rem;" target="_blank">
+<a class="btn btn-secondary btn-sm" href="https://pepy.tech/projects/isgc" rel="noopener noreferrer" style="margin-top: 0.25rem;" target="_blank">
+<i class="fas fa-chart-line"></i> Pepy Stats (12.7k)
+                            </a>
+<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/isgc/" rel="noopener noreferrer" style="margin-top: 0.25rem;" target="_blank">
 <i class="fab fa-python"></i> PyPI: isgc
                             </a>
 </div>
@@ -3343,11 +3609,11 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <div class="pub-card-authors">
 <strong>Ahsan Tariq (Lead Author &amp; Package Creator)</strong> et al.
                             </div>
-<p class="pub-card-desc">Granular computing and fuzzy rough set nearest neighbor (FRNN) classification frameworks to resolve boundary uncertainty and semantic ambiguity in short social media text for multi-class emotion detection (Joy, Anger, Sadness, Fear). Shipped as the open-source PyPI package <strong>emotion-analysis (v0.1.6)</strong> with <strong>2,360+ downloads</strong>, integrating BERT &amp; RoBERTa contextual transformer embeddings with Pearson Correlation Coefficient (PCC) benchmarking on SemEval datasets.</p>
+<p class="pub-card-desc">Granular computing and fuzzy rough set nearest neighbor (FRNN) classification frameworks to resolve boundary uncertainty and semantic ambiguity in short social media text for multi-class emotion detection (Joy, Anger, Sadness, Fear). Shipped as the open-source PyPI package <strong>emotion-analysis (v0.1.6)</strong> with <strong>8,100+ downloads</strong>, integrating BERT &amp; RoBERTa contextual transformer embeddings with Pearson Correlation Coefficient (PCC) benchmarking on SemEval datasets.</p>
 <div class="pub-card-pills">
 <span class="pub-pill pill-primary"><i class="fas fa-check-double"></i> Published Package &amp; Paper</span>
 <span class="pub-pill pill-accent"><i class="fab fa-python"></i> PyPI: emotion-analysis (v0.1.6)</span>
-<span class="pub-pill pill-production"><i class="fas fa-download"></i> 2,360+ Downloads</span>
+<span class="pub-pill pill-production"><i class="fas fa-download"></i> 8,100+ Downloads</span>
 <span class="pub-pill"><i class="fab fa-github"></i> GitHub: ahsantariq7/emotion_analysis</span>
 <span class="pub-pill"><i class="fas fa-brain"></i> BERT / RoBERTa + FRNN</span>
 <span class="pub-pill"><i class="fas fa-chart-bar"></i> SemEval Benchmark</span>
@@ -3360,9 +3626,54 @@ Here's a simple breakdown of the different areas I work in — explained in plai
 <button class="pub-cert-btn" onclick="document.querySelector('#publications [src*=\'dataset_statistics_plot.png\']').click()">
 <i class="fas fa-search-plus"></i> View Statistics
                             </button>
-<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/emotion-analysis/" style="margin-top: 0.25rem;" target="_blank">
+<a class="btn btn-secondary btn-sm" href="https://pepy.tech/projects/emotion-analysis" rel="noopener noreferrer" style="margin-top: 0.25rem;" target="_blank">
+<i class="fas fa-chart-line"></i> Pepy Stats (8.1k)
+                            </a>
+<a class="btn btn-secondary btn-sm" href="https://pypi.org/project/emotion-analysis/" rel="noopener noreferrer" style="margin-top: 0.25rem;" target="_blank">
 <i class="fab fa-python"></i> PyPI Package
                             </a>
+</div>
+</div>
+</div>
+<!-- Interactive 3D / 4D / 5D Multi-Dimensional Research Visualizer -->
+<div class="lab-3d-section reveal" id="publications-3d-lab" style="padding: 3rem 0 1rem;">
+<div class="lab-header-wrap">
+<span class="lab-eyebrow"><i class="fas fa-cubes"></i> Interactive 3D / 4D / 5D Research Workbench</span>
+<h3 class="lab-title tech-only" style="font-size: clamp(1.5rem, 2.5vw, 2rem);">Explore Published Research Across 3D, 4D &amp; 5D Manifolds</h3>
+<h3 class="lab-title nt-only" style="font-size: clamp(1.5rem, 2.5vw, 2rem); display:none;">Interactive 3D / 4D / 5D Scientific Charts</h3>
+<p class="lab-subtitle tech-only">Select any published study or robotics system below to rotate, zoom, and scrub its multi-dimensional experimental space directly in the browser.</p>
+<p class="lab-subtitle nt-only" style="display:none;">Pick any research project tab below, then drag the chart around, play the 4D time slider, or click the detailed scientific plates to inspect zoomed results.</p>
+</div>
+<div class="pub-3d-tabs" id="pub3dTabs">
+<button class="pub-3d-tab active" data-spec="mvtec-surface" type="button"><i class="fas fa-microscope"></i> MVTec AD (5D)</button>
+<button class="pub-3d-tab" data-spec="federated-defense" type="button"><i class="fas fa-shield-halved"></i> Federated TAG (4D)</button>
+<button class="pub-3d-tab" data-spec="unsw-classifiers" type="button"><i class="fas fa-shield-virus"></i> UNSW NIDS (5D)</button>
+<button class="pub-3d-tab" data-spec="frnn-emotion" type="button"><i class="fas fa-brain"></i> Fuzzy Rough FRNN (5D)</button>
+<button class="pub-3d-tab" data-spec="isgc-trajectory" type="button"><i class="fas fa-graduation-cap"></i> ISGC Grading (3D/4D)</button>
+<button class="pub-3d-tab" data-spec="husky-costmap" type="button"><i class="fas fa-robot"></i> Husky SLAM (3D/4D)</button>
+<button class="pub-3d-tab" data-spec="hector-flight" type="button"><i class="fas fa-helicopter"></i> Hector 6-DOF (5D)</button>
+</div>
+<div id="pub3dMount"></div>
+<div class="lab-plates-grid" style="margin-top: 1.5rem;">
+<div class="lab-plate-card lightbox-trigger" data-caption="Granular Fuzzy Rough Nearest Neighbors (FRNN) 5D Manifold: Disambiguating Emotion Boundary Overlap (PyPI emotion-analysis · 8,100+ Downloads)" title="Click to zoom FRNN 5D Manifold">
+<img alt="Fuzzy Rough Emotion 5D Manifold" loading="lazy" src="assets/images/research/frnn-emotion-5d-manifold.jpg"/>
+<div class="lab-plate-cap">
+<div>
+<strong>FRNN Emotion Detection · 5D Granular Boundary Manifold</strong>
+<span>PyPI: emotion-analysis v0.1.6 · 8,100+ Downloads · BERT/RoBERTa + FRNN</span>
+</div>
+<i class="fas fa-expand-alt" style="color: #c084fc;"></i>
+</div>
+</div>
+<div class="lab-plate-card lightbox-trigger" data-caption="ISGC Academic Computing 3D/4D Grading Surface: Precision Semester SGPA/CGPA Curve (DOI: 10.5281/zenodo.12688032 · 12,700+ Downloads)" title="Click to zoom ISGC 3D/4D Grading Manifold">
+<img alt="ISGC Academic Computing 3D/4D Surface" loading="lazy" src="assets/images/research/isgc-academic-5d-trajectory.jpg"/>
+<div class="lab-plate-cap">
+<div>
+<strong>ISGC Python Engine · 3D/4D Multi-Tier Grading Manifold</strong>
+<span>PyPI: isgc v1.0.2 · 12,700+ Downloads · Zenodo DOI Verified</span>
+</div>
+<i class="fas fa-expand-alt" style="color: #38bdf8;"></i>
+</div>
 </div>
 </div>
 </div>
@@ -3810,6 +4121,24 @@ Comprehensive 4-year engineering curriculum. Awarded Ignite National Technology 
 </div>
 <!-- Hidden lightbox trigger for transcript photo -->
 <img alt="Official B.Sc. Computer Systems Engineering Academic Transcript - Ahsan Tariq" class="lightbox-trigger" data-caption="The Islamia University of Bahawalpur, Pakistan — Official B.Sc. Computer Systems Engineering Transcript (Roll No: F20BCSEN1M01026 | CGPA: 3.40 / 4.00 | 141 Credit Hours | Session: 2020-2024)" id="transcript-lightbox-trigger" src="transcript.jpg" style="position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px;"/>
+<script src="assets/js/world-countries-110m.js"></script>
 <script src="script.js"></script>
+<script src="assets/js/research-3d4d5d-lab.js"></script>
+<script>
+(function() {
+    const mountEl = document.getElementById('pub3dMount');
+    const tabsEl = document.getElementById('pub3dTabs');
+    if (mountEl && tabsEl && window.Research3DLab) {
+        window.Research3DLab.mount(mountEl, 'mvtec-surface', { fullSpan: true });
+        tabsEl.querySelectorAll('.pub-3d-tab').forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabsEl.querySelectorAll('.pub-3d-tab').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                window.Research3DLab.mount(mountEl, btn.dataset.spec, { fullSpan: true });
+            });
+        });
+    }
+})();
+</script>
 <div class="nt-mode-banner"><i class="fas fa-sparkles" style="margin-right: 6px;"></i>Plain English Mode · Simple Words · Real Problems Solved</div></body>
 </html>
