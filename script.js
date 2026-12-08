@@ -4545,8 +4545,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Index #skills Categories so clicked skill tags always resolve to architecture context
         document.querySelectorAll('#skills .skill-category').forEach((card) => {
-            const title = (card.querySelector('h3')?.textContent || '').trim();
-            const pills = [...card.querySelectorAll('.skill-tags span')].map(s => s.textContent.trim()).join(', ');
+            const title = (card.querySelector('h3')?.textContent || '').replace(/\s+/g, ' ').trim();
+            const pills = [...card.querySelectorAll('.skill-tags span')].map(s => s.textContent.replace(/\s+/g, ' ').trim()).join(', ');
             CMD_ENTRIES.push({
                 group: 'Technical Stack',
                 icon: 'fa-microchip',
@@ -4662,8 +4662,9 @@ document.addEventListener('DOMContentLoaded', () => {
             tag.tabIndex = 0;
             tag.setAttribute('role', 'button');
             tag.style.cursor = 'pointer';
-            tag.title = `Inspect shipped systems built with ${tag.textContent.trim()}`;
-            const triggerSkillSearch = () => openCmdPalette(resolveSkillQuery(tag.textContent.trim()));
+            const cleanText = tag.textContent.replace(/\s+/g, ' ').trim();
+            tag.title = `Inspect shipped systems built with ${cleanText}`;
+            const triggerSkillSearch = () => openCmdPalette(resolveSkillQuery(cleanText));
             tag.addEventListener('click', triggerSkillSearch);
             tag.addEventListener('keydown', (e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
@@ -4870,7 +4871,7 @@ document.addEventListener('DOMContentLoaded', () => {
             return cats.map((el, cIdx) => {
                 const spans = [...el.querySelectorAll('.skill-tags span')];
                 return spans.map(sp => {
-                    const raw = sp.textContent.trim();
+                    const raw = sp.textContent.replace(/\s+/g, ' ').trim();
                     const featured = Boolean(sp.getAttribute('style') && sp.getAttribute('style').includes('font-weight'));
                     return {
                         raw,
@@ -5509,8 +5510,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 venue: c.dataset.resVenue || 'Research',
                 statusHtml: statusNode ? statusNode.innerHTML : 'Monograph',
                 isPublished: Boolean(statusNode && statusNode.classList.contains('status-published')),
-                titleTech: (c.querySelector('h3.tech-only')?.textContent || '').trim(),
-                titleNt: (c.querySelector('h3.nt-only')?.textContent || '').trim(),
+                titleTech: (c.querySelector('h3.tech-only')?.textContent || '').replace(/\s+/g, ' ').trim(),
+                titleNt: (c.querySelector('h3.nt-only')?.textContent || '').replace(/\s+/g, ' ').trim(),
                 descTechHtml: c.querySelector('p.research-desc.tech-only')?.innerHTML || '',
                 descNtHtml: c.querySelector('p.nt-only')?.innerHTML || '',
                 kpis,
