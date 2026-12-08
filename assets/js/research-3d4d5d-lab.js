@@ -363,10 +363,15 @@
                 this.render();
             });
 
-            window.addEventListener('resize', () => {
+            this._onResize = () => {
+                if (!this.canvas || !this.canvas.isConnected) {
+                    window.removeEventListener('resize', this._onResize);
+                    return;
+                }
                 this.resize();
                 this.render();
-            });
+            };
+            window.addEventListener('resize', this._onResize);
 
             if (typeof IntersectionObserver !== 'undefined') {
                 const io = new IntersectionObserver((entries) => {
@@ -379,7 +384,7 @@
         startLoop() {
             if (this._raf) return;
             const step = () => {
-                if (!this.playing && !this.autoOrbit) {
+                if (!this.canvas || !this.canvas.isConnected || (!this.playing && !this.autoOrbit)) {
                     this._raf = null;
                     return;
                 }
@@ -1677,6 +1682,54 @@
                 ];
             },
             insight: 'Visualizes ISGC’s exact piecewise-linear grading transform (`>=85% -> 4.00`, `70–84.9% -> 3.0–3.9`, `60–69.9% -> 2.0–2.9`) across 8 academic semesters with credit-hour weighted precision rounding.'
+        },
+
+        'ranbval-secrets': {
+            id: 'ranbval-5d-vault',
+            mode: 'surface',
+            palette: 'cyber',
+            kicker: '5D Zero-Knowledge Security · JISRC #449 (PyPI ranbval-sdk v4.4.0 · npm v0.15.0 · 33,500+ Downloads)',
+            title: '3D Repository-Bound Cipher Isolation × Key Rotation Epoch × Zero-Knowledge Surface',
+            axes: {
+                xLabel: 'Distributed Service Scope (1 → 12 Nodes)', xShort: 'Service Scope',
+                yLabel: 'Security Tier (Plain .env → Repo-Bound AEAD)', yShort: 'Isolation Tier',
+                zLabel: 'Plaintext Leakage Elimination (%)', zShort: 'ZK Shield',
+                t4Label: 'Key Rotation & Ephemeral Epoch (E0 → E4)',
+                d5Label: 'In-Memory Injection Integrity', d5Short: 'ZK Binding'
+            },
+            d5MinLabel: 'Plaintext .env Exposed', d5MaxLabel: 'Zero-Knowledge Verified',
+            camera: { yaw: 0.72, pitch: 0.44, zoom: 1.0 },
+            defaultT4: 0.75,
+            formatT4: (t) => `Epoch ${Math.round(t * 4)}: ${t < 0.25 ? 'Baseline Vault Provisioning' : (t < 0.6 ? 'CI/CD Ephemeral Injection' : (t < 0.85 ? 'Repo-Bound Key Rotation' : 'Zero-Knowledge Full Lock'))}`,
+            buildGrid: (t4) => {
+                const rows = [];
+                const epochBoost = 0.08 * Math.sin(t4 * Math.PI * 0.5);
+                for (let j = 0; j < 9; j++) {
+                    const row = [];
+                    const tierNorm = j / 8;
+                    const y = lerp(-0.9, 0.9, tierNorm);
+                    for (let i = 0; i < 9; i++) {
+                        const scopeNorm = i / 8;
+                        const x = lerp(-0.9, 0.9, scopeNorm);
+                        const base = Math.pow(tierNorm, 1.35) * (0.94 - 0.12 * (1 - tierNorm) * scopeNorm) + epochBoost * tierNorm;
+                        const norm = clamp(base, 0.04, 1.0);
+                        row.push({
+                            x, y,
+                            z: lerp(-0.62, 0.66, norm),
+                            c5: norm,
+                            title: `Tier ${j + 1}/9 · ${1 + Math.round(scopeNorm * 11)} Services`,
+                            html: `1D Scope: <b>${1 + Math.round(scopeNorm * 11)} Services</b><br>2D Model: <b>${tierNorm > 0.7 ? 'Repo-Bound AEAD + RAM Injection' : (tierNorm > 0.35 ? 'Static Encrypted Store' : 'Plaintext .env')}</b><br>3D Leakage Shield: <b>${(norm * 100).toFixed(1)}%</b>`
+                        });
+                    }
+                    rows.push(row);
+                }
+                return rows;
+            },
+            getLandmarks: (t4) => [
+                { x: 0.68, y: 0.86, z: 0.65, c5: 0.98, r: 8, tag: 'Zero-Knowledge Peak', title: 'Repository-Bound Vault', html: 'Eliminates `.env` files on disk via client-side encrypted envelopes & runtime memory injection.' },
+                { x: 0.68, y: -0.78, z: -0.58, c5: 0.08, r: 7, tag: 'Plaintext .env Risk', title: 'Unprotected .env Baseline', html: 'Static dotfiles expose credentials across CI runners, backups, and multi-repo clones.' }
+            ],
+            insight: 'Models architectural attack-surface reduction moving from static <strong>plaintext .env dotfiles</strong> to <strong>repository-bound asymmetric envelopes</strong> and ephemeral in-memory secret injection across rotating epochs.'
         }
     };
 
