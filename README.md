@@ -1,36 +1,36 @@
 <!-- ╔══════════════════════════════════════════════════════════════════╗ -->
-<!--                  AHSAN TARIQ · PROFILE README v2                  -->
-<!--   Palette: mint #00F7B5 · violet #7C3AED · ink #0d1117            -->
+<!--                  AHSAN TARIQ · PROFILE README v3                  -->
+<!--  Few external images on purpose: GitHub rate-limits badge hosts.  -->
 <!-- ╚══════════════════════════════════════════════════════════════════╝ -->
 
 <div align="center">
 
 <a href="https://ahsantariq.ranbval.com">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:2a0f5c,100:00F7B5&height=270&section=header&text=Ahsan%20Tariq&fontSize=78&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=AI%2FML%20Engineer%20%C2%B7%20Forward%20Deployed%20Engineer%20%C2%B7%20Founder%20of%20Ranbval&descSize=18&descAlignY=62" alt="Ahsan Tariq" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=240&section=header&text=Ahsan%20Tariq&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Forward%20Deployed%20Engineer%20%E2%80%A2%20Founder%20of%20Ranbval&descAlignY=58&descSize=18" alt="Ahsan Tariq" width="100%" />
 </a>
 
 <a href="https://ahsantariq.ranbval.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=700&color=00F7B5&center=true&vCenter=true&width=780&height=48&lines=Autonomous+multi-agent+AI+systems%2C+shipped+to+production;Zero-trust+secrets+vault+%E2%80%94+Ranbval+Secret;24%2B+live+systems+for+clients+in+the+USA%2C+UK+%26+Europe;%22Automate.+Optimize.+Repeat.%22" alt="tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00F7B5&center=true&vCenter=true&width=860&height=46&lines=Autonomous+multi-agent+AI+systems%2C+shipped+to+production;Zero-trust+secrets+vault+%E2%80%94+Ranbval+Secret;24%2B+live+systems+for+clients+in+the+USA%2C+UK+%26+Europe" alt="tagline" />
 </a>
-
-<br/><br/>
-
-<a href="https://ahsantariq.ranbval.com"><img src="https://img.shields.io/badge/PORTFOLIO-00F7B5?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=0d1117" /></a>
-<a href="https://www.linkedin.com/in/ahsan-tariq-comp-engr/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
-<a href="mailto:ahsantariq0724@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://ranbval.com"><img src="https://img.shields.io/badge/RANBVAL-7C3AED?style=for-the-badge&logo=keycdn&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://github.com/ahsantariq7"><img src="https://img.shields.io/badge/GITHUB-PERSONAL-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://github.com/tariqdreamstech"><img src="https://img.shields.io/badge/GITHUB-TARIQDREAMSTECH-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Open_to-AI_%2F_Forward_Deployed_Roles-00F7B5?style=flat-square&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Based_in-Pakistan_%F0%9F%87%B5%F0%9F%87%B0-0A66C2?style=flat-square&labelColor=0d1117" />
-<a href="https://leetcode.com/u/ahsantariq7/"><img src="https://img.shields.io/badge/LeetCode-103_solved-FFA116?style=flat-square&logo=leetcode&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://www.kaggle.com/engrahsantariq"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-20BEFF?style=flat-square&logo=kaggle&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://orcid.org/0009-0005-0673-8369"><img src="https://img.shields.io/badge/ORCID-0009--0005--0673--8369-A6CE39?style=flat-square&logo=orcid&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://www.webofscience.com/wos/author/record/OMK-7734-2025"><img src="https://img.shields.io/badge/WoS-OMK--7734--2025-5E33BF?style=flat-square&labelColor=0d1117" /></a>
-<img src="https://komarev.com/ghpvc/?username=TariqDreamsTech&style=flat-square&color=00F7B5&label=PROFILE+VIEWS&labelColor=0d1117" />
+<a href="https://ahsantariq.ranbval.com"><img src="https://img.shields.io/badge/PORTFOLIO-00F7B5?style=for-the-badge&labelColor=0d1117" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ahsan-tariq-comp-engr/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" /></a>
+<a href="mailto:ahsantariq0724@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&labelColor=0d1117" alt="Email" /></a>
+<a href="https://ranbval.com"><img src="https://img.shields.io/badge/RANBVAL-7C3AED?style=for-the-badge&labelColor=0d1117" alt="Ranbval" /></a>
+<a href="https://github.com/ahsantariq7"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&labelColor=0d1117" alt="GitHub" /></a>
+
+<br/><br/>
+
+<sub>
+📍 Pakistan &nbsp;·&nbsp; 🟢 Open to AI / Forward Deployed roles &nbsp;·&nbsp;
+<a href="https://leetcode.com/u/ahsantariq7/">LeetCode</a> &nbsp;·&nbsp;
+<a href="https://www.kaggle.com/engrahsantariq">Kaggle Expert</a> &nbsp;·&nbsp;
+<a href="https://orcid.org/0009-0005-0673-8369">ORCID</a> &nbsp;·&nbsp;
+<a href="https://www.webofscience.com/wos/author/record/OMK-7734-2025">Web of Science</a> &nbsp;·&nbsp;
+<a href="https://github.com/tariqdreamstech">GitHub (TariqDreamsTech)</a>
+</sub>
 
 <br/><br/>
 
@@ -72,8 +72,7 @@ whoami:
 
 **Pick your portfolio mode**
 
-<a href="https://ahsantariq.ranbval.com"><img src="https://img.shields.io/badge/⚙️_TECHNICAL_%26_ARCHITECTURE-for_engineers_%26_CTOs-7C3AED?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://ahsantariq.ranbval.com"><img src="https://img.shields.io/badge/💬_PLAIN_ENGLISH-for_founders_%26_non--coders-00C896?style=for-the-badge&labelColor=0d1117" /></a>
+[⚙️ **Technical & Architecture**](https://ahsantariq.ranbval.com) <sub>for engineers & CTOs</sub> &nbsp;&nbsp;│&nbsp;&nbsp; [💬 **Plain English**](https://ahsantariq.ranbval.com) <sub>for founders & non-coders</sub>
 
 <sub>The portfolio has a toggle: same projects, explained for your background.</sub><br/>
 <a href="https://ahsantariq.ranbval.com/Ahsan_Tariq_Portfolio.pdf">📄 Portfolio PDF</a> &nbsp;·&nbsp;
@@ -139,7 +138,7 @@ graph LR
 <td width="33%" valign="top">
 
 ### 🔐 [Secret](https://secret.ranbval.com)
-![live](https://img.shields.io/badge/LIVE-00F7B5?style=flat-square&labelColor=0d1117)
+🟢 **LIVE**
 
 Encrypted API-key vault that ends plaintext `.env` leaks. Repository-bound signed tokens, runtime SDKs, live issuance telemetry, zero-downtime cutover.
 
@@ -147,7 +146,7 @@ Encrypted API-key vault that ends plaintext `.env` leaks. Repository-bound signe
 <td width="33%" valign="top">
 
 ### 🏥 [Health](https://health.ranbval.com)
-![build](https://img.shields.io/badge/IN_BUILD-FFA116?style=flat-square&labelColor=0d1117)
+🟠 **IN BUILD**
 
 AI clinical companion and zero-knowledge encrypted health-record vault with visit summaries, drug-interaction alerts and an emergency profile.
 
@@ -155,7 +154,7 @@ AI clinical companion and zero-knowledge encrypted health-record vault with visi
 <td width="33%" valign="top">
 
 ### 🧠 [Social](https://socialapp.ranbval.com)
-![build](https://img.shields.io/badge/IN_BUILD-FFA116?style=flat-square&labelColor=0d1117)
+🟠 **IN BUILD**
 
 AI social super-platform: multi-persona companions, encrypted media vault, AI-hosted group games and an anti-harassment guard. [Case study →](https://ahsantariq.ranbval.com/case-studies/ranbval-social/index.html)
 
@@ -165,7 +164,7 @@ AI social super-platform: multi-persona companions, encrypted media vault, AI-ho
 <td width="33%" valign="top">
 
 ### 📄 [Resume](https://resume.ranbval.com)
-![build](https://img.shields.io/badge/IN_BUILD-FFA116?style=flat-square&labelColor=0d1117)
+🟠 **IN BUILD**
 
 Interactive, verifiable AI resume. Recruiters talk to a candidate twin and see signed proof of work instead of a static PDF.
 
@@ -173,7 +172,7 @@ Interactive, verifiable AI resume. Recruiters talk to a candidate twin and see s
 <td width="33%" valign="top">
 
 ### 🔭 [Discovery](https://discovery.ranbval.com)
-![concept](https://img.shields.io/badge/CONCEPT-7C3AED?style=flat-square&labelColor=0d1117)
+🟣 **CONCEPT**
 
 Autonomous research agent that reads papers, maps citation graphs and detects research gaps across disciplines.
 
@@ -181,7 +180,7 @@ Autonomous research agent that reads papers, maps citation graphs and detects re
 <td width="33%" valign="top">
 
 ### 💬 [Conversations](https://conversations.ranbval.com)
-![concept](https://img.shields.io/badge/CONCEPT-7C3AED?style=flat-square&labelColor=0d1117)
+🟣 **CONCEPT**
 
 One inbox for WhatsApp, email and LinkedIn with a persistent memory layer per client. [Case study →](https://ahsantariq.ranbval.com/case-studies/ranbval-conversations/index.html)
 
@@ -194,8 +193,7 @@ One inbox for WhatsApp, email and LinkedIn with a persistent memory layer per cl
 
 <div align="center">
 
-[![PyPI](https://img.shields.io/pypi/v/ranbval-sdk?style=for-the-badge&label=PyPI&color=3775A9&logo=pypi&logoColor=white&labelColor=0d1117)](https://pypi.org/project/ranbval-sdk/)
-[![npm](https://img.shields.io/npm/v/ranbval-sdk?style=for-the-badge&label=npm&color=CB3837&logo=npm&logoColor=white&labelColor=0d1117)](https://www.npmjs.com/package/ranbval-sdk)
+📦 [**PyPI · ranbval-sdk**](https://pypi.org/project/ranbval-sdk/) &nbsp;·&nbsp; 📦 [**npm · ranbval-sdk**](https://www.npmjs.com/package/ranbval-sdk)
 
 ```bash
 pip install ranbval-sdk     # zero-knowledge secrets for Python
@@ -216,21 +214,21 @@ npm  install ranbval-sdk    # same, for Node.js
 
 **[🏥 Ambica (Dovetail)](https://ahsantariq.ranbval.com/case-studies/ambica-dovetail/index.html)**<br/>
 <sub>Multi-tenant ops portal on GCP Cloud Run with a live NetSuite SuiteQL mirror, fleet and air telematics, DocuSign and role-based RAG.</sub><br/><br/>
-![r](https://img.shields.io/badge/37_modules-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/<60s_approvals-7C3AED?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/$141.3M_cargo-0A66C2?style=flat-square&labelColor=0d1117)
+`37 modules` `<60 s approvals` `$141.3M cargo`
 
 </td>
 <td width="33%" valign="top">
 
 **[🏘 Terry Properties](https://ahsantariq.ranbval.com/case-studies/terry-accounting/index.html)**<br/>
 <sub>AI accountant: Gmail and WhatsApp invoices → OCR → dedup → Buildium + QuickBooks across 150 properties.</sub><br/><br/>
-![r](https://img.shields.io/badge/99.4%25_OCR-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/88.5%25_less_entry-7C3AED?style=flat-square&labelColor=0d1117)
+`99.4% OCR` `88.5% less entry`
 
 </td>
 <td width="33%" valign="top">
 
 **[📞 TRANSACT ULTD](https://ahsantariq.ranbval.com/case-studies/transact-ultd/index.html)**<br/>
 <sub>Voice AI on Retell + Twilio SIP with live handoff to 5 human reps and automatic IRIS CRM sync.</sub><br/><br/>
-![r](https://img.shields.io/badge/<850ms_voice-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/5_rep_forwarding-7C3AED?style=flat-square&labelColor=0d1117)
+`<850 ms voice` `5-rep forwarding`
 
 </td>
 </tr>
@@ -239,21 +237,21 @@ npm  install ranbval-sdk    # same, for Node.js
 
 **[🧑‍🎤 Qira AI](https://ahsantariq.ranbval.com/case-studies/qira-ai/index.html)**<br/>
 <sub>Digital-twin avatar backend with MediaPipe 468-pt mesh, cached neural TTS and EN↔RU translation.</sub><br/><br/>
-![r](https://img.shields.io/badge/<100ms_TTS-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/468_landmarks-7C3AED?style=flat-square&labelColor=0d1117)
+`<100 ms TTS` `468 landmarks`
 
 </td>
 <td width="33%" valign="top">
 
 **[📈 ProspectIntelligence](https://ahsantariq.ranbval.com/case-studies/prospect-intelligence/index.html)**<br/>
 <sub>Sales copilot built on Gemini 2.5 Pro explicit context caching with a deterministic cache router.</sub><br/><br/>
-![r](https://img.shields.io/badge/90%25+_cost_cut-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/<840ms-7C3AED?style=flat-square&labelColor=0d1117)
+`90%+ cost cut` `<840 ms`
 
 </td>
 <td width="33%" valign="top">
 
 **[⚡ hddisenos](https://ahsantariq.ranbval.com/case-studies/hddisenos-automation/index.html)**<br/>
 <sub>Self-hosted automation platform on Coolify running Gemini, HubSpot, Zoho and Facebook pipelines.</sub><br/><br/>
-![r](https://img.shields.io/badge/57_pipelines-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/60%25_less_manual-7C3AED?style=flat-square&labelColor=0d1117)
+`57 pipelines` `60% less manual`
 
 </td>
 </tr>
@@ -262,21 +260,21 @@ npm  install ranbval-sdk    # same, for Node.js
 
 **[🧭 2456.ai](https://ahsantariq.ranbval.com/case-studies/2456-ai-platform/index.html)**<br/>
 <sub>Django + FastAPI hybrid with Pinecone search over 5,000+ tools and LangChain DAG workflow synthesis.</sub><br/><br/>
-![r](https://img.shields.io/badge/<25ms_search-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/5,000+_tools-7C3AED?style=flat-square&labelColor=0d1117)
+`<25 ms search` `5,000+ tools`
 
 </td>
 <td width="33%" valign="top">
 
 **[✉️ InstaMailAI](https://ahsantariq.ranbval.com/case-studies/instamail-ai/index.html)**<br/>
 <sub>MongoDB Atlas Vector Search and RAG for email intelligence across 8.4M+ vectors.</sub><br/><br/>
-![r](https://img.shields.io/badge/18.2ms_p95-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/94.8%25_acceptance-7C3AED?style=flat-square&labelColor=0d1117)
+`18.2 ms p95` `94.8% acceptance`
 
 </td>
 <td width="33%" valign="top">
 
 **[☁️ Jericho AI](https://ahsantariq.ranbval.com/case-studies/jericho-ai-multicloud/index.html)**<br/>
 <sub>Multi-cloud GenAI-Ops swarm unifying AWS, Azure, GCP, IBM and OCI with autonomous self-healing.</sub><br/><br/>
-![r](https://img.shields.io/badge/38.4%25_cost_cut-00F7B5?style=flat-square&labelColor=0d1117) ![r](https://img.shields.io/badge/5_clouds-7C3AED?style=flat-square&labelColor=0d1117)
+`38.4% cost cut` `5 clouds`
 
 </td>
 </tr>
@@ -321,14 +319,14 @@ npm  install ranbval-sdk    # same, for Node.js
 
 | | Work | Venue | Status |
 |:-:|:--|:--|:--|
-| 🛡 | **ANOVA F-Test Feature Selection for ML-Based Network Intrusion Detection on UNSW-NB15** · 98.67% binary accuracy | JISRC (SZABIST) · #429 | ![a](https://img.shields.io/badge/ACCEPTED-00F7B5?style=flat-square&labelColor=0d1117) |
-| 🚗 | **Trust as a Gate, Not a Weight** · robust federated aggregation, holds up to 45% Byzantine clients | JISRC · #460 | ![r](https://img.shields.io/badge/UNDER_REVIEW-FFA116?style=flat-square&labelColor=0d1117) |
-| 🔐 | **Ranbval Secret Manager** · replacing plaintext `.env` files with zero-knowledge security | JISRC · #449 | ![r](https://img.shields.io/badge/UNDER_REVIEW-FFA116?style=flat-square&labelColor=0d1117) |
-| 🏭 | **[Three Paradigms, One Benchmark](https://ahsantariq.ranbval.com/case-studies/mvtec-defect-benchmark/index.html)** · CLIP vs FPN–Attention vs autoencoders on MVTec AD | Benchmark study | ![s](https://img.shields.io/badge/PUBLISHED-7C3AED?style=flat-square&labelColor=0d1117) |
-| 😊 | **[emotion-analysis](https://pypi.org/project/emotion-analysis/)** · fuzzy-rough nearest neighbours + BERT/RoBERTa for tweets | PyPI + paper · [GitHub](https://github.com/ahsantariq7/emotion_analysis) | ![p](https://img.shields.io/badge/PUBLISHED-00F7B5?style=flat-square&labelColor=0d1117) |
-| 🎓 | **[isgc](https://pypi.org/project/isgc/)** · SGPA/CGPA analytics for transcripts · [DOI 10.5281/zenodo.12688032](https://doi.org/10.5281/zenodo.12688032) | PyPI + paper · [GitHub](https://github.com/ahsantariq7/isgc) | ![p](https://img.shields.io/badge/PUBLISHED-00F7B5?style=flat-square&labelColor=0d1117) |
-| 🎬 | **[ranbval-reel-generator](https://github.com/ahsantariq7/ranbval-reel-generator)** · one audio file → captioned AI vertical reel (Colab, MIT) | Open source | ![o](https://img.shields.io/badge/OPEN_SOURCE-181717?style=flat-square&logo=github&labelColor=0d1117) |
-| 🐧 | **[Linux Monitoring System](https://github.com/ahsantariq7/Linux-Monitoring-System)** · webcam intruder capture + SMTP alert on login | Open source | ![o](https://img.shields.io/badge/OPEN_SOURCE-181717?style=flat-square&logo=github&labelColor=0d1117) |
+| 🛡 | **ANOVA F-Test Feature Selection for ML-Based Network Intrusion Detection on UNSW-NB15** · 98.67% binary accuracy | JISRC (SZABIST) · #429 | ✅ **Accepted** |
+| 🚗 | **Trust as a Gate, Not a Weight** · robust federated aggregation, holds up to 45% Byzantine clients | JISRC · #460 | 📝 Under review |
+| 🔐 | **Ranbval Secret Manager** · replacing plaintext `.env` files with zero-knowledge security | JISRC · #449 | 📝 Under review |
+| 🏭 | **[Three Paradigms, One Benchmark](https://ahsantariq.ranbval.com/case-studies/mvtec-defect-benchmark/index.html)** · CLIP vs FPN–Attention vs autoencoders on MVTec AD | Benchmark study | ✅ Published |
+| 😊 | **[emotion-analysis](https://pypi.org/project/emotion-analysis/)** · fuzzy-rough nearest neighbours + BERT/RoBERTa for tweets · [GitHub](https://github.com/ahsantariq7/emotion_analysis) | PyPI + paper | ✅ Published |
+| 🎓 | **[isgc](https://pypi.org/project/isgc/)** · SGPA/CGPA analytics for transcripts · [DOI](https://doi.org/10.5281/zenodo.12688032) · [GitHub](https://github.com/ahsantariq7/isgc) | PyPI + paper | ✅ Published |
+| 🎬 | **[ranbval-reel-generator](https://github.com/ahsantariq7/ranbval-reel-generator)** · one audio file → captioned AI vertical reel (Colab, MIT) | Open source | 🎁 Released |
+| 🐧 | **[Linux Monitoring System](https://github.com/ahsantariq7/Linux-Monitoring-System)** · webcam intruder capture + SMTP alert on login | Open source | 🎁 Released |
 
 <br/>
 
@@ -380,30 +378,10 @@ npm  install ranbval-sdk    # same, for Node.js
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,cpp,bash,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,cpp,bash,fastapi,django,flask,react,nodejs,pytorch,tensorflow&theme=dark" alt="languages and frameworks" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,mysql,gcp,aws,azure,docker,nginx,githubactions,linux&theme=dark" alt="data and cloud" />
 
-**Backend · Frontend · ML**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,react,nodejs,pytorch,tensorflow&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/LangGraph-FF6B35?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white&labelColor=0d1117" />
-
-**Data & vector stores**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,mysql&theme=dark" />
-<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Atlas_Vector_Search-13AA52?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0d1117" />
-
-**Cloud & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=gcp,aws,azure,docker,nginx,githubactions,linux&theme=dark" />
-
-**Robotics & edge**<br/>
-<img src="https://img.shields.io/badge/ROS%20%2F%20ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Gazebo-FF6600?style=for-the-badge&labelColor=0d1117" />
+<sub>**LLM & agents:** LangGraph · LangChain · Claude · Gemini · OpenAI · n8n &nbsp;│&nbsp; **Vectors:** Pinecone · MongoDB Atlas Vector Search &nbsp;│&nbsp; **Robotics:** ROS / ROS2 · OpenCV · Gazebo</sub>
 
 </div>
 
@@ -491,14 +469,8 @@ npm  install ranbval-sdk    # same, for Node.js
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=TariqDreamsTech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00f7b5&icon_color=00f7b5&text_color=c9d1d9" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TariqDreamsTech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&text_color=c9d1d9&langs_count=8" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TariqDreamsTech&theme=github_dark" width="98%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TariqDreamsTech&theme=github_dark" height="200" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TariqDreamsTech&theme=github_dark&utcOffset=5" height="200" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=TariqDreamsTech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00f7b5&icon_color=00f7b5&text_color=c9d1d9" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TariqDreamsTech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&text_color=c9d1d9&langs_count=8" alt="Top languages" />
 
 </div>
 
@@ -513,14 +485,14 @@ Or want to argue about LangGraph vs vanilla agents? My inbox is open.
 
 <br/>
 
-<a href="mailto:ahsantariq0724@gmail.com"><img src="https://img.shields.io/badge/REACH_OUT-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://ahsantariq.ranbval.com"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-00F7B5?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=0d1117" /></a>
-<a href="https://www.linkedin.com/in/ahsan-tariq-comp-engr/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://ranbval.com"><img src="https://img.shields.io/badge/TRY_RANBVAL-7C3AED?style=for-the-badge&logo=keycdn&logoColor=white&labelColor=0d1117" /></a>
+[📧 **ahsantariq0724@gmail.com**](mailto:ahsantariq0724@gmail.com) &nbsp;·&nbsp;
+[🌐 **Portfolio**](https://ahsantariq.ranbval.com) &nbsp;·&nbsp;
+[💼 **LinkedIn**](https://www.linkedin.com/in/ahsan-tariq-comp-engr/) &nbsp;·&nbsp;
+[🔐 **Try Ranbval**](https://ranbval.com)
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:2a0f5c,100:00F7B5&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=120&section=footer" alt="" width="100%" />
 
 <sub><i>Built with too much coffee and a strong opinion on production-grade Python ☕</i></sub>
 
